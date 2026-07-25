@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Pricing Plans & Packages | CargoFlow AI Logistics</title>
+  <meta name="description" content="View transparent pricing options for CargoFlow AI. Starter, Business, and Enterprise plans tailored for warehouses, transport networks, and distributors.">
+  <meta name="keywords" content="logistics software price, B2B SaaS plans, cargo software cost, transport optimization pricing">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CargoFlow AI Pricing Plans">
+  <meta property="og:description" content="Choose the perfect pricing tier for your logistics operations. Standard and Enterprise plans.">
+  <meta property="og:image" content="assets/cargoflow-og.jpg">
+
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "CargoFlow AI Subscription plans",
+    "description": "Logistics optimization and shipment tracking subscription packages.",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Starter Plan",
+        "price": "99.00",
+        "priceCurrency": "USD",
+        "billingDuration": "mo"
+      },
+      {
+        "@type": "Offer",
+        "name": "Business Plan",
+        "price": "299.00",
+        "priceCurrency": "USD",
+        "billingDuration": "mo"
+      },
+      {
+        "@type": "Offer",
+        "name": "Enterprise Plan",
+        "price": "899.00",
+        "priceCurrency": "USD",
+        "billingDuration": "mo"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="url(#brandGrad)"/>
+          <path d="M2 17L12 22L22 17" stroke="url(#brandGrad)" stroke-width="2"/>
+          <path d="M2 12L12 17L22 12" stroke="url(#brandGrad)" stroke-width="2"/>
+          <defs>
+            <linearGradient id="brandGrad" x1="2" y1="2" x2="22" y2="22">
+              <stop stop-color="#06b6d4"/>
+              <stop offset="1" stop-color="#6366f1"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="logo-text">Cargo<span>Flow AI</span></div>
+      </a>
+      
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-controls="primary-nav" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="primary-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="product.html" class="nav-link">Product</a>
+        <a href="pricing.html" class="nav-link">Pricing</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <div class="nav-actions">
+          <a href="contact.html" class="btn btn-secondary btn-sm" style="padding: 0.5rem 1rem; font-size: var(--fs-xs);">Sign In</a>
+          <a href="contact.html" class="btn btn-primary btn-sm" style="padding: 0.5rem 1rem; font-size: var(--fs-xs);">Schedule Demo</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Pricing Hero & Billing Selector -->
+  <section class="section" style="padding-top: calc(var(--header-height) + 4rem)">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Subscription Plans</span>
+        <h1 class="section-title">Flexible Pricing for <span class="text-gradient">Any Scale</span></h1>
+        <p class="section-description">
+          Choose a subscription tier that matches your active fleet capacity. All plans include core shipment tracking features.
+        </p>
+      </div>
+
+      <!-- Billing Switch -->
+      <div class="pricing-toggle-container">
+        <span class="pricing-toggle-label active" id="labelMonthly">Bill Monthly</span>
+        <div class="pricing-switch-wrapper">
+          <input type="checkbox" id="billingToggle" class="pricing-switch">
+          <label for="billingToggle" class="pricing-slider" aria-label="Toggle billing interval"></label>
+        </div>
+        <span class="pricing-toggle-label" id="labelYearly">Bill Annually</span>
+        <span class="pricing-badge-save">Save 20%</span>
+      </div>
+
+      <!-- Plan Cards Grid -->
+      <div class="pricing-grid">
+        <!-- Starter Plan -->
+        <div class="card pricing-card">
+          <div class="price-header">
+            <h3>Starter</h3>
+            <p>Ideal for local warehouses and small logistics distributors.</p>
+            <div class="price-amount">
+              <span class="price-amount-currency">$</span>
+              <span class="price-amount-value" id="starterPrice">99</span>
+              <span class="price-amount-period">/mo</span>
+            </div>
+          </div>
+          <ul class="price-features">
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Up to 15 active fleets tracked
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Basic AI route planning
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              1 Warehouse integration
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              5 Active team seats
+            </li>
+            <li class="disabled">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              Developer API / Webhooks
+            </li>
+            <li class="disabled">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              SAP/Oracle ERP integration
+            </li>
+          </ul>
+          <a href="contact.html?plan=starter" class="btn btn-secondary">Get Started</a>
+        </div>
+
+        <!-- Business Plan -->
+        <div class="card pricing-card popular">
+          <span class="popular-badge">Most Popular</span>
+          <div class="price-header">
+            <h3>Business</h3>
+            <p>Designed for mid-sized transport and manufacturing networks.</p>
+            <div class="price-amount">
+              <span class="price-amount-currency">$</span>
+              <span class="price-amount-value" id="businessPrice">299</span>
+              <span class="price-amount-period">/mo</span>
+            </div>
+          </div>
+          <ul class="price-features">
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Up to 80 active fleets tracked
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Advanced AI route optimization
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Unlimited warehouse connections
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              25 Active team seats
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Developer API Access
+            </li>
+            <li class="disabled">
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              Dedicated SLA / Architect Support
+            </li>
+          </ul>
+          <a href="contact.html?plan=business" class="btn btn-primary">Start 14-day Free Trial</a>
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="card pricing-card">
+          <div class="price-header">
+            <h3>Enterprise</h3>
+            <p>Ideal for global export/import companies needing custom rules.</p>
+            <div class="price-amount">
+              <span class="price-amount-currency">$</span>
+              <span class="price-amount-value" id="enterprisePrice">899</span>
+              <span class="price-amount-period">/mo</span>
+            </div>
+          </div>
+          <ul class="price-features">
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Unlimited active fleets tracked
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Custom machine learning route models
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              SAP/Oracle/Custom ERP syncs
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Unlimited team seats
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              API access & Webhooks support
+            </li>
+            <li>
+              <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+              Dedicated support manager (SLA 1h)
+            </li>
+          </ul>
+          <a href="contact.html?plan=enterprise" class="btn btn-secondary">Contact Corporate Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Feature Comparison -->
+  <section class="section" style="background: rgba(255, 255, 255, 0.01); border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border);">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Feature Comparison</h2>
+        <p class="section-description">Compare details across our plans to identify the correct scope for your operational volume.</p>
+      </div>
+
+      <div class="comparison-container">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Feature Capability</th>
+              <th class="cell-center">Starter</th>
+              <th class="cell-center">Business</th>
+              <th class="cell-center">Enterprise</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Active Geofence Tracking limits</td>
+              <td class="cell-center">15 Trucks</td>
+              <td class="cell-center">80 Trucks</td>
+              <td class="cell-center">Unlimited</td>
+            </tr>
+            <tr>
+              <td>AI Optimization Heuristic</td>
+              <td class="cell-center">Standard Routes</td>
+              <td class="cell-center">Priority Scheduling</td>
+              <td class="cell-center">Custom ML Weights</td>
+            </tr>
+            <tr>
+              <td>API Access Console</td>
+              <td class="cell-center">—</td>
+              <td class="cell-center">REST SDKs</td>
+              <td class="cell-center">REST + Webhooks</td>
+            </tr>
+            <tr>
+              <td>SAP / ERP connectors</td>
+              <td class="cell-center">—</td>
+              <td class="cell-center">—</td>
+              <td class="cell-center">Custom ERP Sync</td>
+            </tr>
+            <tr>
+              <td>Support SLA Response</td>
+              <td class="cell-center">24h Email</td>
+              <td class="cell-center">2h Live Chat</td>
+              <td class="cell-center">1h Dedicated Phone</td>
+            </tr>
+            <tr>
+              <td>Audit Reports History</td>
+              <td class="cell-center">30 Days</td>
+              <td class="cell-center">1 Year</td>
+              <td class="cell-center">Unlimited</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing FAQs Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Pricing FAQ</span>
+        <h2 class="section-title">Plans & Billing Details</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-header" aria-expanded="false" aria-controls="pricing-ans-1">
+            Can we change our subscription tier at any time?
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+          <div class="faq-content" id="pricing-ans-1">
+            <div class="faq-content-inner">
+              Yes, you can upgrade your plan instantly from your billing settings panel. Downgrades or plan cancellations will take effect at the end of your current active billing cycle.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-header" aria-expanded="false" aria-controls="pricing-ans-2">
+            Are there any hidden set-up fees?
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+          <div class="faq-content" id="pricing-ans-2">
+            <div class="faq-content-inner">
+              No. Starter and Business plans have zero configuration charges. For Enterprise clients requiring customized ERP coding or on-site deployment consultation, we calculate configuration estimates in a transparent statement of work.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-header" aria-expanded="false" aria-controls="pricing-ans-3">
+            Do you support customized pilot testing?
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+          <div class="faq-content" id="pricing-ans-3">
+            <div class="faq-content-inner">
+              Yes! For companies with over 100 trucks in their fleet network, we coordinate a 30-day sandbox pilot showing real-time route efficiency metrics before any subscription contract signing. Contact sales for detail options.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="url(#brandGradFooter)"/>
+              <path d="M2 17L12 22L22 17" stroke="url(#brandGradFooter)" stroke-width="2"/>
+              <path d="M2 12L12 17L22 12" stroke="url(#brandGradFooter)" stroke-width="2"/>
+              <defs>
+                <linearGradient id="brandGradFooter" x1="2" y1="2" x2="22" y2="22">
+                  <stop stop-color="#06b6d4"/>
+                  <stop offset="1" stop-color="#6366f1"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="logo-text">Cargo<span>Flow AI</span></div>
+          </a>
+          <p class="footer-desc">Next-generation enterprise software providing end-to-end supply chain logistics visibility and automated operations management.</p>
+        </div>
+        
+        <div>
+          <h4 class="footer-links-title">Product</h4>
+          <ul class="footer-links-list">
+            <li><a href="product.html" class="footer-link">Core Platform</a></li>
+            <li><a href="product.html#tracking" class="footer-link">Shipment Tracking</a></li>
+            <li><a href="product.html#fleet" class="footer-link">Fleet Management</a></li>
+            <li><a href="pricing.html" class="footer-link">Pricing Plans</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Company</h4>
+          <ul class="footer-links-list">
+            <li><a href="contact.html" class="footer-link">About CargoFlow</a></li>
+            <li><a href="contact.html" class="footer-link">Enterprise Sales</a></li>
+            <li><a href="contact.html" class="footer-link">Support Desk</a></li>
+            <li><a href="contact.html" class="footer-link">Contact Form</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-links-title">Resources</h4>
+          <ul class="footer-links-list">
+            <li><a href="product.html#api" class="footer-link">Developer APIs</a></li>
+            <li><a href="index.html#features" class="footer-link">Feature List</a></li>
+            <li><a href="index.html#faq" class="footer-link">FAQ Guide</a></li>
+            <li><a href="contact.html" class="footer-link">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 CargoFlow AI Inc. All rights reserved.</p>
+        <!-- The required training task notice -->
+        <div class="assignment-notice">Built for Digital Heroes Training Task</div>
+        <div style="display: flex; gap: 1rem;">
+          <a href="#" class="footer-link">Terms</a>
+          <a href="#" class="footer-link">Privacy</a>
+          <a href="#" class="footer-link">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

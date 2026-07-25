@@ -1,0 +1,10 @@
+# Node dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp test files
+test.txt
+write_html.js
