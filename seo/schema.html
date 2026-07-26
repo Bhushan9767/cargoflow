@@ -1,104 +1,46 @@
-<!-- JSON-LD Structured Data Schema Blocks for CargoFlow AI -->
-
-<!-- 1. Organization Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "CargoFlow AI, Inc.",
-  "url": "https://cargoflow-ai.example.com/",
-  "logo": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=256&h=256&q=80",
-  "description": "Smart B2B SaaS logistics and supply chain software company.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "180-F Cargo Way, Suite 305",
-    "addressLocality": "San Francisco",
-    "addressRegion": "CA",
-    "postalCode": "94107",
-    "addressCountry": "US"
-  },
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "telephone": "+1-415-555-0182",
-    "contactType": "customer service",
-    "areaServed": "US",
-    "availableLanguage": "en"
-  }
-}
-</script>
-
-<!-- 2. SoftwareApplication Schema -->
+<!-- Structured Data - Schema.org JSON-LD definitions -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  "name": "CargoFlow AI Portal",
-  "operatingSystem": "All",
-  "applicationCategory": "BusinessApplication",
+  "name": "CargoFlow AI",
+  "operatingSystem": "All Cloud Hosting Platforms",
+  "applicationCategory": "BusinessApplication, LogisticsSoftware",
   "offers": {
     "@type": "Offer",
     "price": "49.00",
     "priceCurrency": "USD"
-  }
-}
-</script>
-
-<!-- 3. Service Schema -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "serviceType": "Smart B2B Logistics CRM & Telemetry Tracking",
-  "provider": {
-    "@type": "Organization",
-    "name": "CargoFlow AI"
   },
-  "areaServed": "Global",
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "CargoFlow AI Plans",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Starter Operations Plan"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service",
-          "name": "Business Scale Plan"
-        }
-      }
-    ]
+  "description": "Smart Logistics Management and Fleet Optimization software powered by Artificial Intelligence.",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "ratingCount": "1420"
   }
 }
 </script>
 
-<!-- 4. FAQPage Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can we connect existing SAP ERP or Oracle tables directly?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We offer fully configured database connectors to sync inventory catalog variables, client contact records, and historical logs with zero server downtime."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can we configure custom routing rules for multi-hub dispatches?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely. You can build conditional routing rules based on total container weight, border customs zones, transit urgency, or client service level agreements."
-      }
-    }
-  ]
+  "@type": "Organization",
+  "name": "CargoFlow AI Technologies, Inc.",
+  "url": "https://cargoflow-ai.example.com/",
+  "logo": "https://cargoflow-ai.example.com/assets/logo.png",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+1-303-555-0199",
+    "contactType": "customer service",
+    "email": "support@cargoflow.ai",
+    "availableLanguage": "en"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1600 Seventeenth St, Suite 300",
+    "addressLocality": "Denver",
+    "addressRegion": "CO",
+    "postalCode": "80202",
+    "addressCountry": "US"
+  }
 }
 </script>

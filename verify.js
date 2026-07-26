@@ -1,67 +1,71 @@
 const fs = require('fs');
 const path = require('path');
 
-const filesToVerify = [
+const filesToCheck = [
   'index.html',
   'product.html',
   'pricing.html',
   'contact.html',
-  'css/styles.css',
-  'js/app.js',
+  'css/style.css',
+  'js/main.js',
   'netlify.toml',
   'README.md',
   'assets/cargoflow-og.jpg'
 ];
 
+let failed = false;
+
 console.log('--- CargoFlow AI Verification Run ---');
 
-let hasError = false;
-
-filesToVerify.forEach(file => {
+// 1. File existence checks
+filesToCheck.forEach(file => {
   const filePath = path.join(__dirname, file);
   if (fs.existsSync(filePath)) {
     const stats = fs.statSync(filePath);
     console.log(`[PASS] File exists: ${file} (${stats.size} bytes)`);
   } else {
-    console.error(`[FAIL] File missing: ${file}`);
-    hasError = true;
+    console.log(`[FAIL] File missing: ${file}`);
+    failed = true;
   }
 });
 
-// HTML basic check: check matching tags for critical blocks
+// 2. Reference & Footer content audits
 const htmlFiles = ['index.html', 'product.html', 'pricing.html', 'contact.html'];
-htmlFiles.forEach(htmlFile => {
-  const filePath = path.join(__dirname, htmlFile);
-  if (!fs.existsSync(filePath)) return;
+const footerNotice = 'Built for Digital Heroes Training Task';
 
-  const content = fs.readFileSync(filePath, 'utf-8');
-  
-  // Verify footer notice
-  if (content.includes("Built for Digital Heroes Training Task")) {
-    console.log(`[PASS] ${htmlFile} contains mandatory footer notice.`);
-  } else {
-    console.error(`[FAIL] ${htmlFile} is missing mandatory footer notice.`);
-    hasError = true;
-  }
+htmlFiles.forEach(file => {
+  const filePath = path.join(__dirname, file);
+  if (fs.existsSync(filePath)) {
+    const content = fs.readFileSync(filePath, 'utf-8');
+    
+    // Check Footer Notice
+    if (content.includes(footerNotice)) {
+      console.log(`[PASS] ${file} contains mandatory footer notice.`);
+    } else {
+      console.log(`[FAIL] ${file} is missing mandatory footer notice.`);
+      failed = true;
+    }
 
-  // Verify stylesheet reference
-  if (content.includes('href="css/styles.css"')) {
-    console.log(`[PASS] ${htmlFile} references css/styles.css.`);
-  } else {
-    console.error(`[FAIL] ${htmlFile} is missing styles.css link.`);
-    hasError = true;
-  }
+    // Check stylesheet reference (css/style.css)
+    if (content.includes('css/style.css')) {
+      console.log(`[PASS] ${file} references css/style.css.`);
+    } else {
+      console.log(`[FAIL] ${file} does not reference css/style.css.`);
+      failed = true;
+    }
 
-  // Verify JS reference
-  if (content.includes('src="js/app.js"')) {
-    console.log(`[PASS] ${htmlFile} references js/app.js.`);
-  } else {
-    console.error(`[FAIL] ${htmlFile} is missing app.js script link.`);
-    hasError = true;
+    // Check script reference (js/main.js)
+    if (content.includes('js/main.js')) {
+      console.log(`[PASS] ${file} references js/main.js.`);
+    } else {
+      console.log(`[FAIL] ${file} does not reference js/main.js.`);
+      failed = true;
+    }
   }
 });
 
-if (hasError) {
+if (failed) {
+  console.log('--- Verification Failed! ---');
   process.exit(1);
 } else {
   console.log('--- All Verification Checks Passed! ---');

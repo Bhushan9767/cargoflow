@@ -223,8 +223,8 @@ img {
 }
 
 .checklist-icon {
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
   border-radius: 50%;
   background-color: var(--color-primary-light);
   display: flex;
@@ -234,10 +234,8 @@ img {
   flex-shrink: 0;
 }
 
-.checklist-icon svg {
-  width: 10px;
-  height: 10px;
-  stroke: currentColor;
+.checklist-icon i {
+  font-size: 10px;
 }
 
 /* Card layout */
@@ -285,9 +283,8 @@ img {
   gap: 0.5rem;
 }
 
-.header-top-item svg {
-  width: 14px;
-  height: 14px;
+.header-top-item i {
+  font-size: 12px;
 }
 
 .header-top-socials {
@@ -304,7 +301,7 @@ img {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background-color: rgba(255, 255, 255, 0.9);
+  background-color: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--color-border);
@@ -788,14 +785,15 @@ input:checked + .slider:before {
   text-decoration: line-through;
 }
 
-.pricing-card-features svg {
+.pricing-card-features i {
+  font-size: 12px;
   width: 14px;
-  height: 14px;
-  stroke: var(--color-primary);
+  text-align: center;
+  color: var(--color-primary);
 }
 
-.pricing-card-features li.disabled svg {
-  stroke: var(--color-text-muted);
+.pricing-card-features li.disabled i {
+  color: var(--color-text-muted);
 }
 
 .pricing-card.highlight {
@@ -861,12 +859,6 @@ input:checked + .slider:before {
   color: var(--color-text-primary);
 }
 
-.comparison-table svg {
-  width: 16px;
-  height: 16px;
-  stroke: var(--color-primary);
-}
-
 /* --- FAQ ACCORDION --- */
 .faq-container {
   max-width: 800px;
@@ -904,10 +896,9 @@ input:checked + .slider:before {
 }
 
 .faq-icon {
-  width: 18px;
-  height: 18px;
   transition: transform var(--transition-normal);
   color: var(--color-text-secondary);
+  font-size: 12px;
 }
 
 .faq-item.active {
@@ -969,9 +960,8 @@ input:checked + .slider:before {
   flex-shrink: 0;
 }
 
-.contact-info-icon svg {
-  width: 20px;
-  height: 20px;
+.contact-info-icon i {
+  font-size: 16px;
 }
 
 .contact-info-text h4 {
@@ -1118,6 +1108,10 @@ textarea.form-input {
   gap: 0.75rem;
   cursor: pointer;
   transition: all var(--transition-fast);
+}
+
+.dash-menu-item i {
+  font-size: 14px;
 }
 
 .dash-menu-item:hover, .dash-menu-item.active {

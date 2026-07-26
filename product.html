@@ -15,7 +15,10 @@
   <meta property="og:description" content="Explore our dashboard preview, real-time shipment monitoring, and dev API integrations.">
   <meta property="og:image" content="assets/cargoflow-og.jpg">
 
-  <link rel="stylesheet" href="css/styles.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
   
   <script type="application/ld+json">
   {
@@ -35,11 +38,11 @@
     <div class="container">
       <div class="header-top-info">
         <div class="header-top-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <i class="fas fa-phone-alt"></i>
           <span>+1 (303) 555-0199</span>
         </div>
         <div class="header-top-item">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <i class="fas fa-envelope"></i>
           <span>support@cargoflow.ai</span>
         </div>
       </div>
@@ -53,7 +56,7 @@
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
-        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 40px; height: 40px;">
           <rect x="2" y="2" width="20" height="20" rx="4" fill="#1b4332"/>
           <path d="M7 12l3 3 7-7" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -72,7 +75,7 @@
         <a href="pricing.html" class="nav-link">Pricing</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <div class="nav-actions">
-          <a href="contact.html" class="btn btn-primary btn-sm" style="padding: 0.5rem 1.25rem;">Get A Quote</a>
+          <a href="contact.html" class="btn btn-primary btn-sm" style="padding: 0.5rem 1.25rem; border-radius: 50px;">Get A Quote</a>
         </div>
       </nav>
     </div>
@@ -103,20 +106,16 @@
             </div>
             <ul class="dash-menu">
               <li class="dash-menu-item active">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
-                Overview Dashboard
+                <i class="fas fa-th-large"></i> Overview Dashboard
               </li>
               <li class="dash-menu-item">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                Shipment Tracking
+                <i class="fas fa-map-marker-alt"></i> Shipment Tracking
               </li>
               <li class="dash-menu-item">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="12.5" cy="18.5" r="2.5"/></svg>
-                Fleet Operations
+                <i class="fas fa-truck"></i> Fleet Operations
               </li>
               <li class="dash-menu-item">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-                Warehouse Inventory
+                <i class="fas fa-boxes"></i> Warehouse Inventory
               </li>
             </ul>
           </aside>
@@ -209,15 +208,15 @@
           </p>
           <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
             <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span class="checklist-icon"><i class="fas fa-check"></i></span>
               Live geolocation coordinates updated at 3-second frequencies.
             </li>
             <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span class="checklist-icon"><i class="fas fa-check"></i></span>
               IoT cargo temperature, humidity, and shock threshold tracking.
             </li>
             <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span class="checklist-icon"><i class="fas fa-check"></i></span>
               Automated smart alarms sent instantly to operations managers.
             </li>
           </ul>
@@ -240,15 +239,15 @@
           </p>
           <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
             <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span class="checklist-icon"><i class="fas fa-check"></i></span>
               32% average reduction in overall transport detour miles.
             </li>
             <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span class="checklist-icon"><i class="fas fa-check"></i></span>
               Automatic dispatching updates for sudden congestion or hazards.
             </li>
             <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span class="checklist-icon"><i class="fas fa-check"></i></span>
               Carbon footprint tracking with optimal green routing alternatives.
             </li>
           </ul>
@@ -265,15 +264,15 @@
           </p>
           <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
             <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span class="checklist-icon"><i class="fas fa-check"></i></span>
               OBD-II hardware diagnostics logs logged on the cloud dashboard.
             </li>
             <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span class="checklist-icon"><i class="fas fa-check"></i></span>
               Hours of Service (HOS) driver alerts to comply with safety limits.
             </li>
             <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span class="checklist-icon"><i class="fas fa-check"></i></span>
               Predictive truck component wear metrics and scheduling alerts.
             </li>
           </ul>
@@ -304,42 +303,44 @@
 
       <!-- Feature 4 (API Showcase) -->
       <div class="feature-detail-row" id="api">
-        <div class="feature-detail-graphic" style="height: auto;">
-          <div class="code-mock">
-            <span class="c-comment">// Initialize CargoFlow API connection</span><br>
-            <span class="c-yellow">const</span> cf = <span class="c-yellow">require</span>(<span class="c-green">'cargoflow-ai-sdk'</span>)(<span class="c-green">'cf_live_8832a'</span>);<br><br>
-            
-            <span class="c-comment">// Query route calculation</span><br>
-            cf.<span class="c-blue">dispatchRoute</span>({<br>
-            &nbsp;&nbsp;origin: <span class="c-green">"Denver Warehouse Hub"</span>,<br>
-            &nbsp;&nbsp;destination: <span class="c-green">"L.A. Cargo Port"</span>,<br>
-            &nbsp;&nbsp;weight: <span class="c-blue">14200</span>, <span class="c-comment">// lbs</span><br>
-            &nbsp;&nbsp;priority: <span class="c-green">"fuel_conservation"</span><br>
-            }).<span class="c-blue">then</span>((res) => {<br>
-            &nbsp;&nbsp;console.<span class="c-blue">log</span>(`Optimal Path computed successfully`);<br>
-            });
-          </div>
-        </div>
-        <div class="feature-detail-content">
+        <div class="feature-detail-content" style="grid-column: 1 / 3; width: 100%;">
           <span class="section-subtitle">API & Integrations</span>
           <h3>Developer-First B2B Architecture</h3>
           <p>
             Connect CargoFlow's analytics engine with your warehouse managers, drivers, and billing software using clean REST frameworks and robust SDKs.
           </p>
-          <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
-            <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
-              REST APIs with full JSON request payloads and fast responses.
-            </li>
-            <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
-              Webhooks providing real-time status updates for external ERP engines.
-            </li>
-            <li class="checklist-item">
-              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
-              Comprehensive documentation with code examples in NodeJS, Python, Go.
-            </li>
-          </ul>
+          
+          <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; margin-top: 2rem; align-items: start;">
+            <div class="code-mock">
+              <span class="c-comment">// Initialize CargoFlow API connection</span><br>
+              <span class="c-yellow">const</span> cf = <span class="c-yellow">require</span>(<span class="c-green">'cargoflow-ai-sdk'</span>)(<span class="c-green">'cf_live_8832a'</span>);<br><br>
+              
+              <span class="c-comment">// Query route calculation</span><br>
+              cf.<span class="c-blue">dispatchRoute</span>({<br>
+              &nbsp;&nbsp;origin: <span class="c-green">"Denver Warehouse Hub"</span>,<br>
+              &nbsp;&nbsp;destination: <span class="c-green">"L.A. Cargo Port"</span>,<br>
+              &nbsp;&nbsp;weight: <span class="c-blue">14200</span>, <span class="c-comment">// lbs</span><br>
+              &nbsp;&nbsp;priority: <span class="c-green">"fuel_conservation"</span><br>
+              }).<span class="c-blue">then</span>((res) => {<br>
+              &nbsp;&nbsp;console.<span class="c-blue">log</span>('Optimal Path calculated successfully');<br>
+              });
+            </div>
+            
+            <ul class="feature-detail-list" style="list-style:none; display:flex; flex-direction:column; gap:0.75rem;">
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check"></i></span>
+                REST APIs with full JSON request payloads.
+              </li>
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check"></i></span>
+                Webhooks providing real-time status updates.
+              </li>
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check"></i></span>
+                Documentation with code examples.
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
 
@@ -366,7 +367,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 40px; height: 40px;">
               <rect x="2" y="2" width="20" height="20" rx="4" fill="#ffffff"/>
               <path d="M7 12l3 3 7-7" stroke="#1b4332" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -419,6 +420,6 @@
     </div>
   </footer>
 
-  <script src="js/app.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
