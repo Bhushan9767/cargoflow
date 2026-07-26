@@ -30,20 +30,32 @@
 </head>
 <body>
 
+  <!-- Top Contact Bar (Matching Reference Image) -->
+  <div class="header-top">
+    <div class="container">
+      <div class="header-top-info">
+        <div class="header-top-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>+1 (303) 555-0199</span>
+        </div>
+        <div class="header-top-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>support@cargoflow.ai</span>
+        </div>
+      </div>
+      <div class="header-top-socials">
+        <span>Mon - Fri: 8:00 AM - 6:00 PM MST</span>
+      </div>
+    </div>
+  </div>
+
   <!-- Navigation Header -->
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
         <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="url(#brandGrad)"/>
-          <path d="M2 17L12 22L22 17" stroke="url(#brandGrad)" stroke-width="2"/>
-          <path d="M2 12L12 17L22 12" stroke="url(#brandGrad)" stroke-width="2"/>
-          <defs>
-            <linearGradient id="brandGrad" x1="2" y1="2" x2="22" y2="22">
-              <stop stop-color="#06b6d4"/>
-              <stop offset="1" stop-color="#6366f1"/>
-            </linearGradient>
-          </defs>
+          <rect x="2" y="2" width="20" height="20" rx="4" fill="#1b4332"/>
+          <path d="M7 12l3 3 7-7" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
         <div class="logo-text">Cargo<span>Flow AI</span></div>
       </a>
@@ -60,15 +72,14 @@
         <a href="pricing.html" class="nav-link">Pricing</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <div class="nav-actions">
-          <a href="contact.html" class="btn btn-secondary btn-sm" style="padding: 0.5rem 1rem; font-size: var(--fs-xs);">Sign In</a>
-          <a href="contact.html" class="btn btn-primary btn-sm" style="padding: 0.5rem 1rem; font-size: var(--fs-xs);">Schedule Demo</a>
+          <a href="contact.html" class="btn btn-primary btn-sm" style="padding: 0.5rem 1.25rem;">Get A Quote</a>
         </div>
       </nav>
     </div>
   </header>
 
   <!-- Product Hero & Showcase -->
-  <section class="product-hero section">
+  <section class="section" style="padding-top: 4rem;">
     <div class="container">
       <div class="section-header">
         <span class="section-subtitle">Platform Tour</span>
@@ -79,17 +90,18 @@
       </div>
 
       <!-- Dashboard Showcase -->
-      <div class="dashboard-showcase">
+      <div class="product-showcase">
         <div class="dash-layout">
           <!-- Sidebar Mockup -->
           <aside class="dash-sidebar">
             <div class="logo" style="font-size: var(--fs-base)">
-              <svg viewBox="0 0 24 24" fill="none" style="width: 20px; height: 20px;">
-                <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="url(#brandGrad)"/>
+              <svg viewBox="0 0 24 24" fill="none" style="width: 24px; height: 24px;">
+                <rect x="2" y="2" width="20" height="20" rx="4" fill="#1b4332"/>
+                <path d="M7 12l3 3 7-7" stroke="#ffffff" stroke-width="3"/>
               </svg>
               <span>CargoFlow Console</span>
             </div>
-            <ul class="dash-sidebar-menu">
+            <ul class="dash-menu">
               <li class="dash-menu-item active">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
                 Overview Dashboard
@@ -106,21 +118,17 @@
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
                 Warehouse Inventory
               </li>
-              <li class="dash-menu-item">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
-                AI Optimizers
-              </li>
             </ul>
           </aside>
 
           <!-- Main Console Area -->
           <main class="dash-main">
-            <div class="dash-header">
-              <div class="dash-header-title">
+            <div class="dash-navbar">
+              <div>
                 <h3>Global Transit Control</h3>
                 <p>Status updates refreshed 15s ago</p>
               </div>
-              <div class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: var(--fs-xs); cursor: default;">
+              <div class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: var(--fs-xs); cursor: default; border-radius:4px;">
                 Console Active
               </div>
             </div>
@@ -153,9 +161,7 @@
             <div class="dash-content-grid">
               <!-- Shipment Track Simulator -->
               <div class="dash-panel">
-                <div class="panel-header">
-                  <h4 class="panel-title">Fictional Fleet Tracker (Denver Network)</h4>
-                </div>
+                <h4>Fictional Fleet Tracker (Denver Network)</h4>
                 <div class="map-simulation">
                   <div class="map-grid-bg"></div>
                 </div>
@@ -163,23 +169,21 @@
 
               <!-- Active Lists -->
               <div class="dash-panel">
-                <div class="panel-header">
-                  <h4 class="panel-title">Live Dispatch Alerts</h4>
-                </div>
+                <h4>Live Dispatch Alerts</h4>
                 <div class="shipment-list">
                   <div class="shipment-row">
                     <span class="shipment-id">TRK-882</span>
-                    <span class="shipment-route">LA ➔ DEN</span>
+                    <span>LA ➔ DEN</span>
                     <span class="shipment-status status-active">In Transit</span>
                   </div>
                   <div class="shipment-row">
                     <span class="shipment-id">TRK-904</span>
-                    <span class="shipment-route">DEN ➔ CHI</span>
+                    <span>DEN ➔ CHI</span>
                     <span class="shipment-status status-delayed">Traffic Delay</span>
                   </div>
                   <div class="shipment-row">
                     <span class="shipment-id">TRK-410</span>
-                    <span class="shipment-route">CHI ➔ ATL</span>
+                    <span>CHI ➔ ATL</span>
                     <span class="shipment-status status-delivered">Completed</span>
                   </div>
                 </div>
@@ -203,49 +207,30 @@
           <p>
             Gain absolute granular control over cargo conditions. Our platform connects directly with vehicle hardware and IoT sensors to monitor status parameters continuously.
           </p>
-          <ul class="feature-detail-list">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
               Live geolocation coordinates updated at 3-second frequencies.
             </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
               IoT cargo temperature, humidity, and shock threshold tracking.
             </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
               Automated smart alarms sent instantly to operations managers.
             </li>
           </ul>
         </div>
         <div class="feature-detail-graphic">
-          <svg viewBox="0 0 200 120" style="width:100%; max-width:320px;" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="200" height="120" rx="10" fill="#0d121f" stroke="rgba(255,255,255,0.05)" stroke-width="2"/>
-            <path d="M20 90C40 90 50 40 80 40C110 40 120 70 150 70C180 70 170 20 185 20" stroke="url(#cyanGlow)" stroke-width="3" stroke-linecap="round"/>
-            <circle cx="80" cy="40" r="5" fill="#06b6d4" stroke="#0b0f19" stroke-width="2"/>
-            <circle cx="150" cy="70" r="5" fill="#6366f1" stroke="#0b0f19" stroke-width="2"/>
-            <defs>
-              <linearGradient id="cyanGlow" x1="20" y1="90" x2="185" y2="20">
-                <stop stop-color="#06b6d4"/>
-                <stop offset="1" stop-color="#6366f1"/>
-              </linearGradient>
-            </defs>
-          </svg>
+          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80" alt="Tracking illustration using warehouse cargo" style="height:100%; object-fit:cover; border-radius:4px;">
         </div>
       </div>
 
       <!-- Feature 2 -->
       <div class="feature-detail-row" id="route">
         <div class="feature-detail-graphic">
-          <svg viewBox="0 0 200 120" style="width:100%; max-width:320px;" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <rect width="200" height="120" rx="10" fill="#0d121f" stroke="rgba(255,255,255,0.05)" stroke-width="2"/>
-            <!-- Original Route (dashed red) -->
-            <path d="M30 60 L170 60" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 4"/>
-            <!-- Optimized Route (solid green) -->
-            <path d="M30 60 C30 60 70 20 100 20 C130 20 170 60 170 60" stroke="#10b981" stroke-width="3"/>
-            <circle cx="100" cy="20" r="4" fill="#10b981"/>
-            <text x="75" y="15" fill="#94a3b8" font-size="8" font-family="sans-serif">AI Optimization path</text>
-          </svg>
+          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=600&q=80" alt="Route planning representation using green transport truck" style="height:100%; object-fit:cover; border-radius:4px;">
         </div>
         <div class="feature-detail-content">
           <span class="section-subtitle">AI Optimizers</span>
@@ -253,17 +238,17 @@
           <p>
             Cut detour miles and reduce driver fatigue. CargoFlow's automated dispatch engine computes traffic, weather, and toll parameters instantly.
           </p>
-          <ul class="feature-detail-list">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
               32% average reduction in overall transport detour miles.
             </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
               Automatic dispatching updates for sudden congestion or hazards.
             </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
               Carbon footprint tracking with optimal green routing alternatives.
             </li>
           </ul>
@@ -278,39 +263,39 @@
           <p>
             Monitor truck diagnostics and driver health parameters to avoid sudden vehicle breakdowns and enforce safe operation practices.
           </p>
-          <ul class="feature-detail-list">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
               OBD-II hardware diagnostics logs logged on the cloud dashboard.
             </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
               Hours of Service (HOS) driver alerts to comply with safety limits.
             </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
               Predictive truck component wear metrics and scheduling alerts.
             </li>
           </ul>
         </div>
         <div class="feature-detail-graphic">
-          <div style="width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 1rem; padding: 1.5rem;">
-            <div style="background: rgba(255, 255, 255, 0.02); padding: 0.75rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.05);">
-              <div style="display:flex; justify-content:space-between; font-size:10px; color:#94a3b8; margin-bottom:4px;">
+          <div style="width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 1rem; padding: 1rem;">
+            <div style="background: var(--color-bg); padding: 0.75rem; border-radius: 4px; border: 1px solid var(--color-border);">
+              <div style="display:flex; justify-content:space-between; font-size:10px; color:var(--color-text-secondary); margin-bottom:4px;">
                 <span>Truck #0882 - Brake Pads</span>
-                <span style="color:#ef4444;">12% Remaining (Wear Alert)</span>
+                <span style="color:var(--color-error); font-weight:700;">12% Remaining (Wear Alert)</span>
               </div>
-              <div style="width:100%; height:8px; background:rgba(255,255,255,0.05); border-radius:10px; overflow:hidden;">
-                <div style="width:12%; height:100%; background:#ef4444;"></div>
+              <div style="width:100%; height:8px; background:var(--color-border); border-radius:10px; overflow:hidden;">
+                <div style="width:12%; height:100%; background:var(--color-error);"></div>
               </div>
             </div>
-            <div style="background: rgba(255, 255, 255, 0.02); padding: 0.75rem; border-radius: 4px; border: 1px solid rgba(255,255,255,0.05);">
-              <div style="display:flex; justify-content:space-between; font-size:10px; color:#94a3b8; margin-bottom:4px;">
+            <div style="background: var(--color-bg); padding: 0.75rem; border-radius: 4px; border: 1px solid var(--color-border);">
+              <div style="display:flex; justify-content:space-between; font-size:10px; color:var(--color-text-secondary); margin-bottom:4px;">
                 <span>Truck #1042 - Engine Temp</span>
-                <span style="color:#10b981;">Normal (85°C)</span>
+                <span style="color:var(--color-success); font-weight:700;">Normal (85°C)</span>
               </div>
-              <div style="width:100%; height:8px; background:rgba(255, 255, 255, 0.05); border-radius:10px; overflow:hidden;">
-                <div style="width:72%; height:100%; background:#10b981;"></div>
+              <div style="width:100%; height:8px; background:var(--color-border); border-radius:10px; overflow:hidden;">
+                <div style="width:72%; height:100%; background:var(--color-success);"></div>
               </div>
             </div>
           </div>
@@ -319,44 +304,42 @@
 
       <!-- Feature 4 (API Showcase) -->
       <div class="feature-detail-row" id="api">
-        <div class="feature-detail-content" style="grid-column: 1 / 3; width: 100%;">
+        <div class="feature-detail-graphic" style="height: auto;">
+          <div class="code-mock">
+            <span class="c-comment">// Initialize CargoFlow API connection</span><br>
+            <span class="c-yellow">const</span> cf = <span class="c-yellow">require</span>(<span class="c-green">'cargoflow-ai-sdk'</span>)(<span class="c-green">'cf_live_8832a'</span>);<br><br>
+            
+            <span class="c-comment">// Query route calculation</span><br>
+            cf.<span class="c-blue">dispatchRoute</span>({<br>
+            &nbsp;&nbsp;origin: <span class="c-green">"Denver Warehouse Hub"</span>,<br>
+            &nbsp;&nbsp;destination: <span class="c-green">"L.A. Cargo Port"</span>,<br>
+            &nbsp;&nbsp;weight: <span class="c-blue">14200</span>, <span class="c-comment">// lbs</span><br>
+            &nbsp;&nbsp;priority: <span class="c-green">"fuel_conservation"</span><br>
+            }).<span class="c-blue">then</span>((res) => {<br>
+            &nbsp;&nbsp;console.<span class="c-blue">log</span>(`Optimal Path computed successfully`);<br>
+            });
+          </div>
+        </div>
+        <div class="feature-detail-content">
           <span class="section-subtitle">API & Integrations</span>
           <h3>Developer-First B2B Architecture</h3>
           <p>
             Connect CargoFlow's analytics engine with your warehouse managers, drivers, and billing software using clean REST frameworks and robust SDKs.
           </p>
-          
-          <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; margin-top: 2rem; align-items: start;">
-            <div class="code-mock">
-              <span class="c-comment">// Initialize CargoFlow API connection</span><br>
-              <span class="c-yellow">const</span> cf = <span class="c-yellow">require</span>(<span class="c-green">'cargoflow-ai-sdk'</span>)(<span class="c-green">'cf_live_8832a'</span>);<br><br>
-              
-              <span class="c-comment">// Query route calculation</span><br>
-              cf.<span class="c-blue">dispatchRoute</span>({<br>
-              &nbsp;&nbsp;origin: <span class="c-green">"Denver Warehouse Hub"</span>,<br>
-              &nbsp;&nbsp;destination: <span class="c-green">"L.A. Cargo Port"</span>,<br>
-              &nbsp;&nbsp;weight: <span class="c-blue">14200</span>, <span class="c-comment">// lbs</span><br>
-              &nbsp;&nbsp;priority: <span class="c-green">"fuel_conservation"</span><br>
-              }).<span class="c-blue">then</span>((res) => {<br>
-              &nbsp;&nbsp;console.<span class="c-blue">log</span>(<span class="c-green">'Optimal Path calculated successfully'</span>);<br>
-              });
-            </div>
-            
-            <ul class="feature-detail-list">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                REST APIs with full JSON request payloads.
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                Webhooks providing real-time status updates.
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                Documentation with code examples.
-              </li>
-            </ul>
-          </div>
+          <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              REST APIs with full JSON request payloads and fast responses.
+            </li>
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Webhooks providing real-time status updates for external ERP engines.
+            </li>
+            <li class="checklist-item">
+              <span class="checklist-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Comprehensive documentation with code examples in NodeJS, Python, Go.
+            </li>
+          </ul>
         </div>
       </div>
 
@@ -369,9 +352,9 @@
       <div class="cta-banner">
         <h2>Want a Custom Workflow Integration?</h2>
         <p>Talk directly with our B2B software architect team to plan a customized integration strategy with your existing SAP or Oracle architecture.</p>
-        <div class="hero-actions" style="justify-content: center; margin-bottom: 0;">
-          <a href="contact.html" class="btn btn-primary">Schedule Architect Call</a>
-          <a href="pricing.html" class="btn btn-secondary">Explore Plans</a>
+        <div class="cta-banner-actions">
+          <a href="contact.html" class="btn btn-white">Schedule Architect Call</a>
+          <a href="pricing.html" class="btn btn-secondary" style="border-color: white; color: white;">Explore Plans</a>
         </div>
       </div>
     </div>
@@ -384,48 +367,41 @@
         <div class="footer-brand">
           <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
             <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="url(#brandGradFooter)"/>
-              <path d="M2 17L12 22L22 17" stroke="url(#brandGradFooter)" stroke-width="2"/>
-              <path d="M2 12L12 17L22 12" stroke="url(#brandGradFooter)" stroke-width="2"/>
-              <defs>
-                <linearGradient id="brandGradFooter" x1="2" y1="2" x2="22" y2="22">
-                  <stop stop-color="#06b6d4"/>
-                  <stop offset="1" stop-color="#6366f1"/>
-                </linearGradient>
-              </defs>
+              <rect x="2" y="2" width="20" height="20" rx="4" fill="#ffffff"/>
+              <path d="M7 12l3 3 7-7" stroke="#1b4332" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            <div class="logo-text">Cargo<span>Flow AI</span></div>
+            <div class="logo-text" style="color: white;">Cargo<span>Flow AI</span></div>
           </a>
-          <p class="footer-desc">Next-generation enterprise software providing end-to-end supply chain logistics visibility and automated operations management.</p>
+          <p>Next-generation enterprise software providing end-to-end supply chain logistics visibility and automated operations management.</p>
         </div>
         
         <div>
-          <h4 class="footer-links-title">Product</h4>
-          <ul class="footer-links-list">
-            <li><a href="product.html" class="footer-link">Core Platform</a></li>
-            <li><a href="product.html#tracking" class="footer-link">Shipment Tracking</a></li>
-            <li><a href="product.html#fleet" class="footer-link">Fleet Management</a></li>
-            <li><a href="pricing.html" class="footer-link">Pricing Plans</a></li>
+          <h4 class="footer-title">Product</h4>
+          <ul class="footer-links">
+            <li><a href="product.html">Core Platform</a></li>
+            <li><a href="product.html#tracking">Shipment Tracking</a></li>
+            <li><a href="product.html#fleet">Fleet Management</a></li>
+            <li><a href="pricing.html">Pricing Plans</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-links-title">Company</h4>
-          <ul class="footer-links-list">
-            <li><a href="contact.html" class="footer-link">About CargoFlow</a></li>
-            <li><a href="contact.html" class="footer-link">Enterprise Sales</a></li>
-            <li><a href="contact.html" class="footer-link">Support Desk</a></li>
-            <li><a href="contact.html" class="footer-link">Contact Form</a></li>
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="contact.html">About CargoFlow</a></li>
+            <li><a href="contact.html">Enterprise Sales</a></li>
+            <li><a href="contact.html">Support Desk</a></li>
+            <li><a href="contact.html">Contact Form</a></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="footer-links-title">Resources</h4>
-          <ul class="footer-links-list">
-            <li><a href="product.html#api" class="footer-link">Developer APIs</a></li>
-            <li><a href="index.html#features" class="footer-link">Feature List</a></li>
-            <li><a href="index.html#faq" class="footer-link">FAQ Guide</a></li>
-            <li><a href="contact.html" class="footer-link">Privacy Policy</a></li>
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="product.html#api">Developer APIs</a></li>
+            <li><a href="index.html#features">Feature List</a></li>
+            <li><a href="index.html#faq">FAQ Guide</a></li>
+            <li><a href="contact.html">Privacy Policy</a></li>
           </ul>
         </div>
       </div>
@@ -434,10 +410,10 @@
         <p>&copy; 2026 CargoFlow AI Inc. All rights reserved.</p>
         <!-- The required training task notice -->
         <div class="assignment-notice">Built for Digital Heroes Training Task</div>
-        <div style="display: flex; gap: 1rem;">
-          <a href="#" class="footer-link">Terms</a>
-          <a href="#" class="footer-link">Privacy</a>
-          <a href="#" class="footer-link">Cookies</a>
+        <div class="footer-bottom-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Cookies</a>
         </div>
       </div>
     </div>
