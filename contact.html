@@ -4,16 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
+  <!-- Preconnect and DNS prefetch for LCP performance -->
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="https://images.unsplash.com">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+
   <!-- SEO Meta Tags -->
   <title>Contact Sales & Support | CargoFlow AI Logistics</title>
   <meta name="description" content="Get in touch with CargoFlow AI. Schedule a platform demo, reach enterprise sales, or contact our 24/7 technical support desk.">
-  <meta name="keywords" content="cargoflow contact, logistics demo request, B2B software support, denver logistics headquarters">
+  
+  <!-- Canonical Link -->
+  <link rel="canonical" href="https://b2bcrm1.netlify.app/contact.html">
   
   <!-- Open Graph -->
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://b2bcrm1.netlify.app/contact.html">
   <meta property="og:title" content="Contact CargoFlow AI">
   <meta property="og:description" content="Reach our sales or operations support desk. Request a custom platform walkthrough.">
   <meta property="og:image" content="assets/cargoflow-og.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://b2bcrm1.netlify.app/contact.html">
+  <meta property="twitter:title" content="Contact CargoFlow AI">
+  <meta property="twitter:description" content="Reach our sales or operations support desk. Request a custom platform walkthrough.">
+  <meta property="twitter:image" content="assets/cargoflow-og.jpg">
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -43,16 +59,19 @@
 </head>
 <body>
 
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- Top Contact Bar (Matching Reference Image) -->
   <div class="header-top">
     <div class="container">
       <div class="header-top-info">
         <div class="header-top-item">
-          <i class="fas fa-phone-alt"></i>
+          <i class="fas fa-phone-alt" aria-hidden="true"></i>
           <span>+1 (303) 555-0199</span>
         </div>
         <div class="header-top-item">
-          <i class="fas fa-envelope"></i>
+          <i class="fas fa-envelope" aria-hidden="true"></i>
           <span>support@cargoflow.ai</span>
         </div>
       </div>
@@ -66,7 +85,7 @@
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
-        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 40px; height: 40px;">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg" width="40" height="40">
           <rect x="2" y="2" width="20" height="20" rx="4" fill="#1b4332"/>
           <path d="M7 12l3 3 7-7" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -83,138 +102,140 @@
         <a href="index.html" class="nav-link">Home</a>
         <a href="product.html" class="nav-link">Product</a>
         <a href="pricing.html" class="nav-link">Pricing</a>
-        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
         <div class="nav-actions">
-          <a href="contact.html" class="btn btn-primary btn-sm" style="padding: 0.5rem 1.25rem; border-radius: 50px;">Get A Quote</a>
+          <a href="contact.html" class="btn btn-primary btn-sm nav-cta-btn">Get A Quote</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <!-- Contact Hero & Form Layout -->
-  <section class="section" style="padding-top: 4rem;">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">Get in Touch</span>
-        <h1 class="section-title">Schedule a <span class="text-gradient">Custom Demo</span></h1>
-        <p class="section-description">
-          Tell us about your fleet network, and one of our logistics integration engineers will customize a sandbox preview for your review.
-        </p>
-      </div>
+  <main id="main-content">
+    <!-- Contact Hero & Form Layout -->
+    <section class="section" style="padding-top: 4rem;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Get in Touch</span>
+          <h1 class="section-title">Schedule a <span class="text-gradient">Custom Demo</span></h1>
+          <p class="section-description">
+            Tell us about your fleet network, and one of our logistics integration engineers will customize a sandbox preview for your review.
+          </p>
+        </div>
 
-      <div class="contact-grid">
-        <!-- Contact Details -->
-        <div class="contact-info">
-          <!-- Address Card -->
-          <div class="contact-info-card">
-            <div class="contact-info-icon">
-              <i class="fas fa-map-marker-alt"></i>
+        <div class="contact-grid">
+          <!-- Contact Details -->
+          <div class="contact-info">
+            <!-- Address Card -->
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+              </div>
+              <div class="contact-info-text">
+                <h4>Headquarters</h4>
+                <p>500 Alcott Center, Suite 300<br>Denver, CO 80202</p>
+              </div>
             </div>
-            <div class="contact-info-text">
-              <h4>Headquarters</h4>
-              <p>500 Alcott Center, Suite 300<br>Denver, CO 80202</p>
+
+            <!-- Email/Phone Card -->
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <i class="fas fa-phone-alt" aria-hidden="true"></i>
+              </div>
+              <div class="contact-info-text">
+                <h4>Inquiries & Support</h4>
+                <p>Sales: sales@cargoflow.ai<br>Corporate: +1 (303) 555-0199</p>
+              </div>
+            </div>
+
+            <!-- Hours Card -->
+            <div class="contact-info-card">
+              <div class="contact-info-icon">
+                <i class="fas fa-clock" aria-hidden="true"></i>
+              </div>
+              <div class="contact-info-text">
+                <h4>Operating Hours</h4>
+                <p>Mon - Fri: 8:00 AM - 6:00 PM MST<br>24/7 Incident dispatch support</p>
+              </div>
             </div>
           </div>
 
-          <!-- Email/Phone Card -->
-          <div class="contact-info-card">
-            <div class="contact-info-icon">
-              <i class="fas fa-phone-alt"></i>
-            </div>
-            <div class="contact-info-text">
-              <h4>Inquiries & Support</h4>
-              <p>Sales: sales@cargoflow.ai<br>Corporate: +1 (303) 555-0199</p>
-            </div>
-          </div>
+          <!-- Form Panel -->
+          <div class="contact-form-card">
+            <form id="contactForm" novalidate>
+              <!-- Form Status Banner -->
+              <div id="formStatus" class="form-status" role="alert"></div>
 
-          <!-- Hours Card -->
-          <div class="contact-info-card">
-            <div class="contact-info-icon">
-              <i class="fas fa-clock"></i>
-            </div>
-            <div class="contact-info-text">
-              <h4>Operating Hours</h4>
-              <p>Mon - Fri: 8:00 AM - 6:00 PM MST<br>24/7 Incident dispatch support</p>
-            </div>
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="name" class="form-label">Full Name *</label>
+                  <input type="text" id="name" class="form-input" placeholder="Marcus Vance" required>
+                </div>
+                <div class="form-group">
+                  <label for="email" class="form-label">Business Email *</label>
+                  <input type="email" id="email" class="form-input" placeholder="mvance@apexsupply.com" required>
+                </div>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="company" class="form-label">Company Name</label>
+                  <input type="text" id="company" class="form-input" placeholder="Apex Supply Chain">
+                </div>
+                <div class="form-group">
+                  <label for="fleet" class="form-label">Active Fleet Size</label>
+                  <select id="fleet" class="form-input">
+                    <option value="small">1 - 15 active trucks</option>
+                    <option value="medium">16 - 80 active trucks</option>
+                    <option value="large">80+ active trucks</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message / Details *</label>
+                <textarea id="message" class="form-input" placeholder="Describe your warehousing setup, current ERP tool, and key optimization goals..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Demo Request</button>
+            </form>
           </div>
         </div>
 
-        <!-- Form Panel -->
-        <div class="contact-form-card">
-          <form id="contactForm" novalidate>
-            <!-- Form Status Banner -->
-            <div id="formStatus" class="form-status" role="alert"></div>
+        <!-- Mock Google Map Simulation -->
+        <div class="map-container" aria-label="Interactive office locations map">
+          <svg width="1000" height="380" viewBox="0 0 1000 380" fill="none" xmlns="http://www.w3.org/2000/svg" loading="lazy">
+            <rect width="1000" height="380" fill="#f8fafc"/>
+            
+            <defs>
+              <pattern id="mapGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="1000" height="380" fill="url(#mapGrid)"/>
+            
+            <!-- Vector US map abstract contour nodes -->
+            <path d="M150 120 Q200 100 300 140 T500 160 T700 110 T900 140" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" fill="none"/>
+            <path d="M220 200 Q320 170 480 220 T680 200 T880 190" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round" fill="none"/>
+            
+            <!-- Denver Headquarters Node (glow marker) -->
+            <circle cx="480" cy="180" r="16" fill="rgba(43, 114, 80, 0.1)"/>
+            <circle cx="480" cy="180" r="8" fill="var(--color-primary)"/>
+            <circle cx="480" cy="180" r="3" fill="#ffffff"/>
+            <text x="480" y="215" fill="var(--color-text-primary)" font-size="12" font-family="var(--font-heading)" font-weight="700" text-anchor="middle">DENVER HQ</text>
+            <text x="480" y="230" fill="var(--color-text-secondary)" font-size="10" font-family="var(--font-body)" text-anchor="middle">500 Alcott Center</text>
 
-            <div class="form-group-row">
-              <div class="form-group">
-                <label for="name" class="form-label">Full Name *</label>
-                <input type="text" id="name" class="form-input" placeholder="Marcus Vance" required>
-              </div>
-              <div class="form-group">
-                <label for="email" class="form-label">Business Email *</label>
-                <input type="email" id="email" class="form-input" placeholder="mvance@apexsupply.com" required>
-              </div>
-            </div>
+            <!-- L.A. Node -->
+            <circle cx="200" cy="240" r="6" fill="var(--color-secondary)"/>
+            <text x="200" y="260" fill="var(--color-text-secondary)" font-size="9" font-family="var(--font-body)" text-anchor="middle">L.A. Port Office</text>
 
-            <div class="form-group-row">
-              <div class="form-group">
-                <label for="company" class="form-label">Company Name</label>
-                <input type="text" id="company" class="form-input" placeholder="Apex Supply Chain">
-              </div>
-              <div class="form-group">
-                <label for="fleet" class="form-label">Active Fleet Size</label>
-                <select id="fleet" class="form-input">
-                  <option value="small">1 - 15 active trucks</option>
-                  <option value="medium">16 - 80 active trucks</option>
-                  <option value="large">80+ active trucks</option>
-                </select>
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="message" class="form-label">Message / Details *</label>
-              <textarea id="message" class="form-input" placeholder="Describe your warehousing setup, current ERP tool, and key optimization goals..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Demo Request</button>
-          </form>
+            <!-- Chicago Node -->
+            <circle cx="700" cy="130" r="6" fill="var(--color-secondary)"/>
+            <text x="700" y="150" fill="var(--color-text-secondary)" font-size="9" font-family="var(--font-body)" text-anchor="middle">Chicago Office</text>
+          </svg>
         </div>
       </div>
-
-      <!-- Mock Google Map Simulation -->
-      <div class="map-container" aria-label="Interactive office locations map">
-        <svg width="100%" height="100%" viewBox="0 0 1000 380" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect width="1000" height="380" fill="#f8fafc"/>
-          
-          <defs>
-            <pattern id="mapGrid" width="40" height="40" patternUnits="userSpaceOnUse">
-              <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e2e8f0" stroke-width="1"/>
-            </pattern>
-          </defs>
-          <rect width="1000" height="380" fill="url(#mapGrid)"/>
-          
-          <!-- Vector US map abstract contour nodes -->
-          <path d="M150 120 Q200 100 300 140 T500 160 T700 110 T900 140" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" fill="none"/>
-          <path d="M220 200 Q320 170 480 220 T680 200 T880 190" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round" fill="none"/>
-          
-          <!-- Denver Headquarters Node (glow marker) -->
-          <circle cx="480" cy="180" r="16" fill="rgba(43, 114, 80, 0.1)"/>
-          <circle cx="480" cy="180" r="8" fill="var(--color-primary)"/>
-          <circle cx="480" cy="180" r="3" fill="#ffffff"/>
-          <text x="480" y="215" fill="var(--color-text-primary)" font-size="12" font-family="var(--font-heading)" font-weight="700" text-anchor="middle">DENVER HQ</text>
-          <text x="480" y="230" fill="var(--color-text-secondary)" font-size="10" font-family="var(--font-body)" text-anchor="middle">500 Alcott Center</text>
-
-          <!-- L.A. Node -->
-          <circle cx="200" cy="240" r="6" fill="var(--color-secondary)"/>
-          <text x="200" y="260" fill="var(--color-text-secondary)" font-size="9" font-family="var(--font-body)" text-anchor="middle">L.A. Port Office</text>
-
-          <!-- Chicago Node -->
-          <circle cx="700" cy="130" r="6" fill="var(--color-secondary)"/>
-          <text x="700" y="150" fill="var(--color-text-secondary)" font-size="9" font-family="var(--font-body)" text-anchor="middle">Chicago Office</text>
-        </svg>
-      </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- Footer -->
   <footer class="footer">
@@ -222,7 +243,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 40px; height: 40px;">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg" width="40" height="40">
               <rect x="2" y="2" width="20" height="20" rx="4" fill="#ffffff"/>
               <path d="M7 12l3 3 7-7" stroke="#1b4332" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -232,7 +253,7 @@
         </div>
         
         <div>
-          <h4 class="footer-title">Product</h4>
+          <h3 class="footer-title">Product</h3>
           <ul class="footer-links">
             <li><a href="product.html">Core Platform</a></li>
             <li><a href="product.html#tracking">Shipment Tracking</a></li>
@@ -242,7 +263,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Company</h4>
+          <h3 class="footer-title">Company</h3>
           <ul class="footer-links">
             <li><a href="contact.html">About CargoFlow</a></li>
             <li><a href="contact.html">Enterprise Sales</a></li>
@@ -252,7 +273,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Resources</h4>
+          <h3 class="footer-title">Resources</h3>
           <ul class="footer-links">
             <li><a href="product.html#api">Developer APIs</a></li>
             <li><a href="index.html#features">Feature List</a></li>

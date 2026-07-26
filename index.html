@@ -4,22 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
+  <!-- Preconnect and DNS prefetch for LCP performance -->
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="https://images.unsplash.com">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+
   <!-- SEO Meta Tags -->
   <title>CargoFlow AI | Smart Logistics Management for Modern Businesses</title>
   <meta name="description" content="CargoFlow AI offers real-time shipment tracking, AI route optimization, and fleet management for modern B2B warehouses, transport companies, and manufacturers.">
-  <meta name="keywords" content="logistics software, B2B SaaS logistics, route optimization, fleet tracking, inventory analytics, supply chain AI">
-  <meta name="author" content="CargoFlow AI">
+  
+  <!-- Canonical Link pointing to live deployment -->
+  <link rel="canonical" href="https://b2bcrm1.netlify.app/index.html">
   
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://cargoflow.ai/">
+  <meta property="og:url" content="https://b2bcrm1.netlify.app/index.html">
   <meta property="og:title" content="CargoFlow AI | Smart Logistics Management">
   <meta property="og:description" content="Streamline warehousing, transport routes, and fleet workflows with CargoFlow AI. Secure, cloud-based logistics software.">
   <meta property="og:image" content="assets/cargoflow-og.jpg">
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://cargoflow.ai/">
+  <meta property="twitter:url" content="https://b2bcrm1.netlify.app/index.html">
   <meta property="twitter:title" content="CargoFlow AI | Smart Logistics Management">
   <meta property="twitter:description" content="Streamline warehousing, transport routes, and fleet workflows with CargoFlow AI. Secure, cloud-based logistics software.">
   <meta property="twitter:image" content="assets/cargoflow-og.jpg">
@@ -32,38 +39,73 @@
   
   <!-- Structured Data - Schema.org -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "CargoFlow AI",
-    "operatingSystem": "All Cloud Platforms",
-    "applicationCategory": "BusinessApplication, LogisticsSoftware",
-    "offers": {
-      "@type": "Offer",
-      "price": "99.00",
-      "priceCurrency": "USD"
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "CargoFlow AI",
+      "operatingSystem": "All Cloud Platforms",
+      "applicationCategory": "BusinessApplication, LogisticsSoftware",
+      "offers": {
+        "@type": "Offer",
+        "price": "99.00",
+        "priceCurrency": "USD"
+      },
+      "description": "Smart Logistics Management and Fleet Optimization software powered by Artificial Intelligence.",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "ratingCount": "1420"
+      }
     },
-    "description": "Smart Logistics Management and Fleet Optimization software powered by Artificial Intelligence.",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "ratingCount": "1420"
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does the initial integration take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most standard ERP integrations (SAP, Oracle NetSuite, Microsoft Dynamics) can be completed within 2 to 3 weeks using our plug-and-play middleware. Custom database syncs may take up to 4 weeks depending on security firewalls."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is our operational data secure on the cloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, security is our primary focus. CargoFlow AI is SOC 2 Type II certified. All data transit is encrypted using TLS 1.3, and resting records utilize AES-256 standard protocols. We host on AWS GovCloud nodes for maximum physical and virtual protection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we customize AI optimization rules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. Through our operations portal, you can customize route priorities (e.g., fuel conservation vs. delivery urgency), define driver shift constraints, establish cargo temperature limit thresholds, and set toll-road exclusion policies."
+          }
+        }
+      ]
     }
-  }
+  ]
   </script>
 </head>
 <body>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <!-- Top Contact Bar (Matching Reference Image) -->
   <div class="header-top">
     <div class="container">
       <div class="header-top-info">
         <div class="header-top-item">
-          <i class="fas fa-phone-alt"></i>
+          <i class="fas fa-phone-alt" aria-hidden="true"></i>
           <span>+1 (303) 555-0199</span>
         </div>
         <div class="header-top-item">
-          <i class="fas fa-envelope"></i>
+          <i class="fas fa-envelope" aria-hidden="true"></i>
           <span>support@cargoflow.ai</span>
         </div>
       </div>
@@ -77,7 +119,7 @@
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
-        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 40px; height: 40px;">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg" width="40" height="40">
           <rect x="2" y="2" width="20" height="20" rx="4" fill="#1b4332"/>
           <path d="M7 12l3 3 7-7" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -91,264 +133,300 @@
       </button>
 
       <nav class="nav" id="primary-nav">
-        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html" class="nav-link active">Home</a>
         <a href="product.html" class="nav-link">Product</a>
         <a href="pricing.html" class="nav-link">Pricing</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <div class="nav-actions">
-          <a href="contact.html" class="btn btn-primary btn-sm" style="padding: 0.5rem 1.25rem; border-radius: 50px;">Get A Quote</a>
+          <a href="contact.html" class="btn btn-primary btn-sm nav-cta-btn">Get A Quote</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero-banner" style="background-image: url('https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&w=1200&q=80');">
-    <div class="container">
-      <div class="hero-banner-content">
-        <h1>Your Trusted Partner <br>in B2B SaaS Logistics</h1>
-        <p>
-          Empower your warehousing, transport routes, and fleet workflows with CargoFlow's automated AI optimization platform.
-        </p>
-        <div class="hero-banner-actions">
-          <a href="contact.html" class="btn btn-white">Get A Quote</a>
-          <a href="product.html" class="btn btn-secondary" style="border-color: white; color: white;">Our Services</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Floating Stats Block -->
-  <section class="stats-block-container" aria-label="Key Performance Indicators">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-box">
-          <div class="stat-value">250+</div>
-          <div class="stat-label">Companies Served</div>
-          <div class="stat-desc">Fictional B2B software accounts running global freight routing.</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-value">1M+</div>
-          <div class="stat-label">Shipments Delivered</div>
-          <div class="stat-desc">Automated tracking routes calculated via ML dispatch.</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-value">99%</div>
-          <div class="stat-label">On-Time Delivery</div>
-          <div class="stat-desc">SLA consistency maintained using route alerts.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Driven by Expertise Section -->
-  <section class="section">
-    <div class="container expertise-grid">
-      <div class="expertise-content">
-        <span class="section-subtitle">ABOUT CARGOFLOW</span>
-        <h2>Driven by Expertise <br>Built for Logistics</h2>
-        <p class="section-description">
-          CargoFlow AI integrates directly with your enterprise resource databases to minimize dispatch delays, optimize driver schedules, and streamline clearance workflows.
-        </p>
-        <div class="expertise-list">
-          <div class="checklist-item">
-            <span class="checklist-icon"><i class="fas fa-check"></i></span>
-            <span>Trusted Expertise</span>
-          </div>
-          <div class="checklist-item">
-            <span class="checklist-icon"><i class="fas fa-check"></i></span>
-            <span>Global Reach</span>
-          </div>
-          <div class="checklist-item">
-            <span class="checklist-icon"><i class="fas fa-check"></i></span>
-            <span>Customized Solutions</span>
-          </div>
-          <div class="checklist-item">
-            <span class="checklist-icon"><i class="fas fa-check"></i></span>
-            <span>Advanced Technology</span>
-          </div>
-        </div>
-        <a href="product.html" class="btn btn-primary">Learn All Services</a>
-      </div>
-      
-      <div class="expertise-visual">
-        <div class="expertise-img-wrapper">
-          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80" alt="Green cargo truck on the highway representing logistics software features">
-        </div>
-        <div class="expertise-badge">
-          <div class="expertise-badge-stars">★ 4.8</div>
-          <div class="expertise-badge-text">
-            <h5>Customer Satisfaction</h5>
-            <p>Based on 10,000+ reviews</p>
+  <main id="main-content">
+    <!-- Hero Section with high priority LCP image layout -->
+    <section class="hero-banner">
+      <img src="https://images.unsplash.com/photo-1518241353330-0f7941c2d9b5?auto=format&fit=crop&w=1200&q=80" 
+           alt="Container port terminal showing freight logistics automated shipping operations" 
+           class="hero-img" 
+           fetchpriority="high" 
+           width="1200" 
+           height="600">
+      <div class="container">
+        <div class="hero-banner-content">
+          <h1>Your Trusted Partner <br>in B2B SaaS Logistics</h1>
+          <p>
+            Empower your warehousing, transport routes, and fleet workflows with CargoFlow's automated AI optimization platform.
+          </p>
+          <div class="hero-banner-actions">
+            <a href="contact.html" class="btn btn-white">Get A Quote</a>
+            <a href="product.html" class="btn btn-secondary btn-hero-outline">Our Services</a>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Why Choose CargoFlow AI Section (Services Grid) -->
-  <section class="section services-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">Why Choose Us</span>
-        <h2 class="section-title">Why Choose CargoFlow AI?</h2>
-        <p class="section-description">Deploying CargoFlow AI helps transport agencies, distributors, and warehouses scale operations seamlessly.</p>
-      </div>
-
-      <div class="grid grid-3">
-        <!-- Service 1 -->
-        <div class="card">
-          <div class="service-card-img">
-            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80" alt="Warehouse logistics shipment transport">
+    <!-- Floating Stats Block -->
+    <section class="stats-block-container" aria-label="Key Performance Indicators">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-value">250+</div>
+            <div class="stat-label">Companies Served</div>
+            <div class="stat-desc">Fictional B2B software accounts running global freight routing.</div>
           </div>
-          <div class="service-card-content">
-            <h3>Freight Transport Tracking</h3>
-            <p>Real-time location updates, geofence status reports, and diagnostic reports logged automatically.</p>
-            <a href="product.html#tracking" class="service-card-link">
-              Read More <i class="fas fa-arrow-right"></i>
-            </a>
+          <div class="stat-box">
+            <div class="stat-value">1M+</div>
+            <div class="stat-label">Shipments Delivered</div>
+            <div class="stat-desc">Automated tracking routes calculated via ML dispatch.</div>
           </div>
-        </div>
-
-        <!-- Service 2 -->
-        <div class="card">
-          <div class="service-card-img">
-            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80" alt="Cargo vessel shipping and supply chain cargo">
-          </div>
-          <div class="service-card-content">
-            <h3>Supply Chain Management</h3>
-            <p>Automate warehouse reordering, inventory diagnostics, and predict stock shortages using AI heuristics.</p>
-            <a href="product.html#fleet" class="service-card-link">
-              Read More <i class="fas fa-arrow-right"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Service 3 -->
-        <div class="card">
-          <div class="service-card-img">
-            <img src="https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=600&q=80" alt="Airplane loading cargo represent air freight customs clearance">
-          </div>
-          <div class="service-card-content">
-            <h3>Customs Brokerage Integration</h3>
-            <p>Synchronize import manifest details and cargo diagnostics with global port databases instantly.</p>
-            <a href="product.html#api" class="service-card-link">
-              Read More <i class="fas fa-arrow-right"></i>
-            </a>
+          <div class="stat-box">
+            <div class="stat-value">99%</div>
+            <div class="stat-label">On-Time Delivery</div>
+            <div class="stat-desc">SLA consistency maintained using route alerts.</div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Meet Our Team Section -->
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">Our Specialists</span>
-        <h2 class="section-title">Meet Our Team of Logistics Experts</h2>
-        <p class="section-description">Meet the engineering architects behind the CargoFlow AI logistics core engines.</p>
-      </div>
-
-      <div class="grid grid-3">
-        <!-- Team Member 1 -->
-        <div class="card">
-          <div class="team-card-img">
-            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Marcus Vance VP of Supply Chain">
-          </div>
-          <div class="team-card-info">
-            <h4>Marcus Vance</h4>
-            <p>VP of Supply Chain</p>
-          </div>
-        </div>
-
-        <!-- Team Member 2 -->
-        <div class="card">
-          <div class="team-card-img">
-            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Sarah Jenkins Director of Operations">
-          </div>
-          <div class="team-card-info">
-            <h4>Sarah Jenkins</h4>
-            <p>Director of Operations</p>
-          </div>
-        </div>
-
-        <!-- Team Member 3 -->
-        <div class="card">
-          <div class="team-card-img">
-            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80" alt="David Carter Lead Integration Architect">
-          </div>
-          <div class="team-card-info">
-            <h4>David Carter</h4>
-            <p>Lead Integration Architect</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Section -->
-  <section class="section section-alt" id="faq" style="border-top: 1px solid var(--color-border);">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">FAQ</span>
-        <h2 class="section-title">Frequently Asked Questions</h2>
-        <p class="section-description">Find answers to common questions about deployment, data security, and service options.</p>
-      </div>
-
-      <div class="faq-container">
-        <div class="faq-item">
-          <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-1">
-            How long does the initial integration take?
-            <i class="fas fa-plus faq-icon"></i>
-          </button>
-          <div class="faq-content" id="faq-ans-1">
-            <div class="faq-content-inner">
-              Most standard ERP integrations (SAP, Oracle NetSuite, Microsoft Dynamics) can be completed within 2 to 3 weeks using our plug-and-play middleware. Custom database syncs may take up to 4 weeks depending on security firewalls.
+    <!-- Driven by Expertise Section -->
+    <section class="section">
+      <div class="container expertise-grid">
+        <div class="expertise-content">
+          <span class="section-subtitle">ABOUT CARGOFLOW</span>
+          <h2>Driven by Expertise <br>Built for Logistics</h2>
+          <p class="section-description">
+            CargoFlow AI integrates directly with your enterprise resource databases to minimize dispatch delays, optimize driver schedules, and streamline clearance workflows.
+          </p>
+          <div class="expertise-list">
+            <div class="checklist-item">
+              <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+              <span>Trusted Expertise</span>
+            </div>
+            <div class="checklist-item">
+              <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+              <span>Global Reach</span>
+            </div>
+            <div class="checklist-item">
+              <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+              <span>Customized Solutions</span>
+            </div>
+            <div class="checklist-item">
+              <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+              <span>Advanced Technology</span>
             </div>
           </div>
+          <a href="product.html" class="btn btn-primary">Learn All Services</a>
         </div>
-
-        <div class="faq-item">
-          <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-2">
-            Is our operational data secure on the cloud?
-            <i class="fas fa-plus faq-icon"></i>
-          </button>
-          <div class="faq-content" id="faq-ans-2">
-            <div class="faq-content-inner">
-              Yes, security is our primary focus. CargoFlow AI is SOC 2 Type II certified. All data transit is encrypted using TLS 1.3, and resting records utilize AES-256 standard protocols. We host on AWS GovCloud nodes for maximum physical and virtual protection.
-            </div>
+        
+        <div class="expertise-visual">
+          <div class="expertise-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=800&q=80" 
+                 alt="Green cargo truck on the highway representing logistics software features" 
+                 width="800" 
+                 height="533" 
+                 loading="lazy">
           </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-3">
-            Can we customize AI optimization rules?
-            <i class="fas fa-plus faq-icon"></i>
-          </button>
-          <div class="faq-content" id="faq-ans-3">
-            <div class="faq-content-inner">
-              Absolutely. Through our operations portal, you can customize route priorities (e.g., fuel conservation vs. delivery urgency), define driver shift constraints, establish cargo temperature limit thresholds, and set toll-road exclusion policies.
+          <div class="expertise-badge">
+            <div class="expertise-badge-stars">★ 4.8</div>
+            <div class="expertise-badge-text">
+              <h5>Customer Satisfaction</h5>
+              <p>Based on 10,000+ reviews</p>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CTA Banner Section -->
-  <section class="section">
-    <div class="container">
-      <div class="cta-banner">
-        <h2>Ready to Optimize Your Logistics?</h2>
-        <p>Join hundreds of high-performing supply chain networks scaling with CargoFlow AI. Schedule a live custom demo with one of our operations engineers.</p>
-        <div class="cta-banner-actions">
-          <a href="contact.html" class="btn btn-white">Schedule Free Demo</a>
-          <a href="pricing.html" class="btn btn-secondary" style="border-color: white; color: white;">View Pricing Plans</a>
+    <!-- Why Choose CargoFlow AI Section (Services Grid) -->
+    <section class="section services-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Why Choose Us</span>
+          <h2 class="section-title">Why Choose CargoFlow AI?</h2>
+          <p class="section-description">Deploying CargoFlow AI helps transport agencies, distributors, and warehouses scale operations seamlessly.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <!-- Service 1 -->
+          <div class="card">
+            <div class="service-card-img">
+              <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80" 
+                   alt="Warehouse logistics shipment transport" 
+                   width="600" 
+                   height="400" 
+                   loading="lazy">
+            </div>
+            <div class="service-card-content">
+              <h3>Freight Transport Tracking</h3>
+              <p>Real-time location updates, geofence status reports, and diagnostic reports logged automatically.</p>
+              <a href="product.html#tracking" class="service-card-link">
+                Read More <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="card">
+            <div class="service-card-img">
+              <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80" 
+                   alt="Cargo vessel shipping and supply chain cargo" 
+                   width="600" 
+                   height="400" 
+                   loading="lazy">
+            </div>
+            <div class="service-card-content">
+              <h3>Supply Chain Management</h3>
+              <p>Automate warehouse reordering, inventory diagnostics, and predict stock shortages using AI heuristics.</p>
+              <a href="product.html#fleet" class="service-card-link">
+                Read More <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="card">
+            <div class="service-card-img">
+              <img src="https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=600&q=80" 
+                   alt="Airplane loading cargo represent air freight customs clearance" 
+                   width="600" 
+                   height="400" 
+                   loading="lazy">
+            </div>
+            <div class="service-card-content">
+              <h3>Customs Brokerage Integration</h3>
+              <p>Synchronize import manifest details and cargo diagnostics with global port databases instantly.</p>
+              <a href="product.html#api" class="service-card-link">
+                Read More <i class="fas fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- Meet Our Team Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Our Specialists</span>
+          <h2 class="section-title">Meet Our Team of Logistics Experts</h2>
+          <p class="section-description">Meet the engineering architects behind the CargoFlow AI logistics core engines.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <!-- Team Member 1 -->
+          <div class="card">
+            <div class="team-card-img">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" 
+                   alt="Marcus Vance VP of Supply Chain" 
+                   width="400" 
+                   height="400" 
+                   loading="lazy">
+            </div>
+            <div class="team-card-info">
+              <h4>Marcus Vance</h4>
+              <p>VP of Supply Chain</p>
+            </div>
+          </div>
+
+          <!-- Team Member 2 -->
+          <div class="card">
+            <div class="team-card-img">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" 
+                   alt="Sarah Jenkins Director of Operations" 
+                   width="400" 
+                   height="400" 
+                   loading="lazy">
+            </div>
+            <div class="team-card-info">
+              <h4>Sarah Jenkins</h4>
+              <p>Director of Operations</p>
+            </div>
+          </div>
+
+          <!-- Team Member 3 -->
+          <div class="card">
+            <div class="team-card-img">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80" 
+                   alt="David Carter Lead Integration Architect" 
+                   width="400" 
+                   height="400" 
+                   loading="lazy">
+            </div>
+            <div class="team-card-info">
+              <h4>David Carter</h4>
+              <p>Lead Integration Architect</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-alt" id="faq" style="border-top: 1px solid var(--color-border);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">FAQ</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-description">Find answers to common questions about deployment, data security, and service options.</p>
+        </div>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-1">
+              How long does the initial integration take?
+              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-content" id="faq-ans-1">
+              <div class="faq-content-inner">
+                Most standard ERP integrations (SAP, Oracle NetSuite, Microsoft Dynamics) can be completed within 2 to 3 weeks using our plug-and-play middleware. Custom database syncs may take up to 4 weeks depending on security firewalls.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-2">
+              Is our operational data secure on the cloud?
+              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-content" id="faq-ans-2">
+              <div class="faq-content-inner">
+                Yes, security is our primary focus. CargoFlow AI is SOC 2 Type II certified. All data transit is encrypted using TLS 1.3, and resting records utilize AES-256 standard protocols. We host on AWS GovCloud nodes for maximum physical and virtual protection.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-header" aria-expanded="false" aria-controls="faq-ans-3">
+              Can we customize AI optimization rules?
+              <i class="fas fa-plus faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-content" id="faq-ans-3">
+              <div class="faq-content-inner">
+                Absolutely. Through our operations portal, you can customize route priorities (e.g., fuel conservation vs. delivery urgency), define driver shift constraints, establish cargo temperature limit thresholds, and set toll-road exclusion policies.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Banner Section -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Ready to Optimize Your Logistics?</h2>
+          <p>Join hundreds of high-performing supply chain networks scaling with CargoFlow AI. Schedule a live custom demo with one of our operations engineers.</p>
+          <div class="cta-banner-actions">
+            <a href="contact.html" class="btn btn-white">Schedule Free Demo</a>
+            <a href="pricing.html" class="btn btn-secondary btn-hero-outline">View Pricing Plans</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- Footer -->
   <footer class="footer">
@@ -356,7 +434,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 40px; height: 40px;">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg" width="40" height="40">
               <rect x="2" y="2" width="20" height="20" rx="4" fill="#ffffff"/>
               <path d="M7 12l3 3 7-7" stroke="#1b4332" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -366,7 +444,7 @@
         </div>
         
         <div>
-          <h4 class="footer-title">Product</h4>
+          <h3 class="footer-title">Product</h3>
           <ul class="footer-links">
             <li><a href="product.html">Core Platform</a></li>
             <li><a href="product.html#tracking">Shipment Tracking</a></li>
@@ -376,7 +454,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Company</h4>
+          <h3 class="footer-title">Company</h3>
           <ul class="footer-links">
             <li><a href="contact.html">About CargoFlow</a></li>
             <li><a href="contact.html">Enterprise Sales</a></li>
@@ -386,7 +464,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Resources</h4>
+          <h3 class="footer-title">Resources</h3>
           <ul class="footer-links">
             <li><a href="product.html#api">Developer APIs</a></li>
             <li><a href="index.html#features">Feature List</a></li>

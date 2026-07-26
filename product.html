@@ -4,16 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
+  <!-- Preconnect and DNS prefetch for LCP performance -->
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="https://images.unsplash.com">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+
   <!-- SEO Meta Tags -->
   <title>Product Capabilities | CargoFlow AI Logistics Software</title>
   <meta name="description" content="Discover CargoFlow AI's core capabilities: Real-time GPS shipment tracking, ML-driven route optimization, smart fleet monitoring, and warehouse analytics.">
-  <meta name="keywords" content="shipment tracking, route optimization, fleet dashboard, inventory analytics, developer API logistics">
+  
+  <!-- Canonical Link -->
+  <link rel="canonical" href="https://b2bcrm1.netlify.app/product.html">
   
   <!-- Open Graph -->
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://b2bcrm1.netlify.app/product.html">
   <meta property="og:title" content="CargoFlow AI Product Features">
   <meta property="og:description" content="Explore our dashboard preview, real-time shipment monitoring, and dev API integrations.">
   <meta property="og:image" content="assets/cargoflow-og.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://b2bcrm1.netlify.app/product.html">
+  <meta property="twitter:title" content="CargoFlow AI Product Features">
+  <meta property="twitter:description" content="Explore our dashboard preview, real-time shipment monitoring, and dev API integrations.">
+  <meta property="twitter:image" content="assets/cargoflow-og.jpg">
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -33,16 +49,19 @@
 </head>
 <body>
 
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- Top Contact Bar (Matching Reference Image) -->
   <div class="header-top">
     <div class="container">
       <div class="header-top-info">
         <div class="header-top-item">
-          <i class="fas fa-phone-alt"></i>
+          <i class="fas fa-phone-alt" aria-hidden="true"></i>
           <span>+1 (303) 555-0199</span>
         </div>
         <div class="header-top-item">
-          <i class="fas fa-envelope"></i>
+          <i class="fas fa-envelope" aria-hidden="true"></i>
           <span>support@cargoflow.ai</span>
         </div>
       </div>
@@ -56,7 +75,7 @@
   <header class="header">
     <div class="container">
       <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
-        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 40px; height: 40px;">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg" width="40" height="40">
           <rect x="2" y="2" width="20" height="20" rx="4" fill="#1b4332"/>
           <path d="M7 12l3 3 7-7" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -71,295 +90,305 @@
 
       <nav class="nav" id="primary-nav">
         <a href="index.html" class="nav-link">Home</a>
-        <a href="product.html" class="nav-link">Product</a>
+        <a href="product.html" class="nav-link active">Product</a>
         <a href="pricing.html" class="nav-link">Pricing</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <div class="nav-actions">
-          <a href="contact.html" class="btn btn-primary btn-sm" style="padding: 0.5rem 1.25rem; border-radius: 50px;">Get A Quote</a>
+          <a href="contact.html" class="btn btn-primary btn-sm nav-cta-btn">Get A Quote</a>
         </div>
       </nav>
     </div>
   </header>
 
-  <!-- Product Hero & Showcase -->
-  <section class="section" style="padding-top: 4rem;">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-subtitle">Platform Tour</span>
-        <h1 class="section-title">The Command Center for <span class="text-gradient">Logistics Networks</span></h1>
-        <p class="section-description">
-          Take absolute control over your operations with an elite B2B dashboard built for speed, real-time insights, and easy configuration.
-        </p>
-      </div>
+  <main id="main-content">
+    <!-- Product Hero & Showcase -->
+    <section class="section" style="padding-top: 4rem;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Platform Tour</span>
+          <h1 class="section-title">The Command Center for <span class="text-gradient">Logistics Networks</span></h1>
+          <p class="section-description">
+            Take absolute control over your operations with an elite B2B dashboard built for speed, real-time insights, and easy configuration.
+          </p>
+        </div>
 
-      <!-- Dashboard Showcase -->
-      <div class="product-showcase">
-        <div class="dash-layout">
-          <!-- Sidebar Mockup -->
-          <aside class="dash-sidebar">
-            <div class="logo" style="font-size: var(--fs-base)">
-              <svg viewBox="0 0 24 24" fill="none" style="width: 24px; height: 24px;">
-                <rect x="2" y="2" width="20" height="20" rx="4" fill="#1b4332"/>
-                <path d="M7 12l3 3 7-7" stroke="#ffffff" stroke-width="3"/>
-              </svg>
-              <span>CargoFlow Console</span>
-            </div>
-            <ul class="dash-menu">
-              <li class="dash-menu-item active">
-                <i class="fas fa-th-large"></i> Overview Dashboard
+        <!-- Dashboard Showcase -->
+        <div class="product-showcase">
+          <div class="dash-layout">
+            <!-- Sidebar Mockup -->
+            <aside class="dash-sidebar">
+              <div class="logo">
+                <svg viewBox="0 0 24 24" fill="none" class="logo-svg" width="24" height="24">
+                  <rect x="2" y="2" width="20" height="20" rx="4" fill="#1b4332"/>
+                  <path d="M7 12l3 3 7-7" stroke="#ffffff" stroke-width="3"/>
+                </svg>
+                <span>CargoFlow Console</span>
+              </div>
+              <ul class="dash-menu">
+                <li class="dash-menu-item active">
+                  <i class="fas fa-th-large" aria-hidden="true"></i> Overview Dashboard
+                </li>
+                <li class="dash-menu-item">
+                  <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Shipment Tracking
+                </li>
+                <li class="dash-menu-item">
+                  <i class="fas fa-truck" aria-hidden="true"></i> Fleet Operations
+                </li>
+                <li class="dash-menu-item">
+                  <i class="fas fa-boxes" aria-hidden="true"></i> Warehouse Inventory
+                </li>
+              </ul>
+            </aside>
+
+            <!-- Main Console Area -->
+            <main class="dash-main">
+              <div class="dash-navbar">
+                <div>
+                  <h3>Global Transit Control</h3>
+                  <p>Status updates refreshed 15s ago</p>
+                </div>
+                <div class="btn btn-primary console-active-badge">
+                  Console Active
+                </div>
+              </div>
+
+              <!-- Stats -->
+              <div class="dash-stats-grid">
+                <div class="dash-stat-card">
+                  <div class="dash-stat-card-label">Active Fleets Dispatched</div>
+                  <div class="dash-stat-card-val">342</div>
+                  <div class="dash-stat-card-trend trend-up">▲ 8.2% vs yesterday</div>
+                </div>
+                <div class="dash-stat-card">
+                  <div class="dash-stat-card-label">On-time SLA Rate</div>
+                  <div class="dash-stat-card-val">99.4%</div>
+                  <div class="dash-stat-card-trend trend-up">▲ 0.1% vs target</div>
+                </div>
+                <div class="dash-stat-card">
+                  <div class="dash-stat-card-label">Idle Warehouse Space</div>
+                  <div class="dash-stat-card-val">12.6%</div>
+                  <div class="dash-stat-card-trend trend-down">▼ 1.4% capacity buffer</div>
+                </div>
+                <div class="dash-stat-card">
+                  <div class="dash-stat-card-label">CO₂ Offset (MT)</div>
+                  <div class="dash-stat-card-val">142.8</div>
+                  <div class="dash-stat-card-trend trend-up">▲ 14.5% automated saving</div>
+                </div>
+              </div>
+
+              <!-- Dashboard Columns -->
+              <div class="dash-content-grid">
+                <!-- Shipment Track Simulator -->
+                <div class="dash-panel">
+                  <h4>Fictional Fleet Tracker (Denver Network)</h4>
+                  <div class="map-simulation">
+                    <div class="map-grid-bg"></div>
+                  </div>
+                </div>
+
+                <!-- Active Lists -->
+                <div class="dash-panel">
+                  <h4>Live Dispatch Alerts</h4>
+                  <div class="shipment-list">
+                    <div class="shipment-row">
+                      <span class="shipment-id">TRK-882</span>
+                      <span>LA ➔ DEN</span>
+                      <span class="shipment-status status-active">In Transit</span>
+                    </div>
+                    <div class="shipment-row">
+                      <span class="shipment-id">TRK-904</span>
+                      <span>DEN ➔ CHI</span>
+                      <span class="shipment-status status-delayed">Traffic Delay</span>
+                    </div>
+                    <div class="shipment-row">
+                      <span class="shipment-id">TRK-410</span>
+                      <span>CHI ➔ ATL</span>
+                      <span class="shipment-status status-delivered">Completed</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </main>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Dive Features -->
+    <section class="section" id="deep-dive" style="border-top: 1px solid var(--color-border);">
+      <div class="container">
+        
+        <!-- Feature 1 -->
+        <div class="feature-detail-row" id="tracking">
+          <div class="feature-detail-content">
+            <span class="section-subtitle">Real-Time Audits</span>
+            <h3>Continuous GPS & IoT Shipment Tracking</h3>
+            <p>
+              Gain absolute granular control over cargo conditions. Our platform connects directly with vehicle hardware and IoT sensors to monitor status parameters continuously.
+            </p>
+            <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                Live geolocation coordinates updated at 3-second frequencies.
               </li>
-              <li class="dash-menu-item">
-                <i class="fas fa-map-marker-alt"></i> Shipment Tracking
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                IoT cargo temperature, humidity, and shock threshold tracking.
               </li>
-              <li class="dash-menu-item">
-                <i class="fas fa-truck"></i> Fleet Operations
-              </li>
-              <li class="dash-menu-item">
-                <i class="fas fa-boxes"></i> Warehouse Inventory
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                Automated smart alarms sent instantly to operations managers.
               </li>
             </ul>
-          </aside>
+          </div>
+          <div class="feature-detail-graphic">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80" 
+                 alt="Tracking illustration using warehouse cargo" 
+                 width="600" 
+                 height="400" 
+                 loading="lazy">
+          </div>
+        </div>
 
-          <!-- Main Console Area -->
-          <main class="dash-main">
-            <div class="dash-navbar">
-              <div>
-                <h3>Global Transit Control</h3>
-                <p>Status updates refreshed 15s ago</p>
-              </div>
-              <div class="btn btn-primary" style="padding: 0.5rem 1rem; font-size: var(--fs-xs); cursor: default; border-radius:4px;">
-                Console Active
-              </div>
-            </div>
+        <!-- Feature 2 -->
+        <div class="feature-detail-row" id="route">
+          <div class="feature-detail-graphic">
+            <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=600&q=80" 
+                 alt="Route planning representation using green transport truck" 
+                 width="600" 
+                 height="400" 
+                 loading="lazy">
+          </div>
+          <div class="feature-detail-content">
+            <span class="section-subtitle">AI Optimizers</span>
+            <h3>Route Optimization Models</h3>
+            <p>
+              Cut detour miles and reduce driver fatigue. CargoFlow's automated dispatch engine computes traffic, weather, and toll parameters instantly.
+            </p>
+            <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                32% average reduction in overall transport detour miles.
+              </li>
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                Automatic dispatching updates for sudden congestion or hazards.
+              </li>
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                Carbon footprint tracking with optimal green routing alternatives.
+              </li>
+            </ul>
+          </div>
+        </div>
 
-            <!-- Stats -->
-            <div class="dash-stats-grid">
-              <div class="dash-stat-card">
-                <div class="dash-stat-card-label">Active Fleets Dispatched</div>
-                <div class="dash-stat-card-val">342</div>
-                <div class="dash-stat-card-trend trend-up">▲ 8.2% vs yesterday</div>
-              </div>
-              <div class="dash-stat-card">
-                <div class="dash-stat-card-label">On-time SLA Rate</div>
-                <div class="dash-stat-card-val">99.4%</div>
-                <div class="dash-stat-card-trend trend-up">▲ 0.1% vs target</div>
-              </div>
-              <div class="dash-stat-card">
-                <div class="dash-stat-card-label">Idle Warehouse Space</div>
-                <div class="dash-stat-card-val">12.6%</div>
-                <div class="dash-stat-card-trend trend-down">▼ 1.4% capacity buffer</div>
-              </div>
-              <div class="dash-stat-card">
-                <div class="dash-stat-card-label">CO₂ Offset (MT)</div>
-                <div class="dash-stat-card-val">142.8</div>
-                <div class="dash-stat-card-trend trend-up">▲ 14.5% automated saving</div>
-              </div>
-            </div>
-
-            <!-- Dashboard Columns -->
-            <div class="dash-content-grid">
-              <!-- Shipment Track Simulator -->
-              <div class="dash-panel">
-                <h4>Fictional Fleet Tracker (Denver Network)</h4>
-                <div class="map-simulation">
-                  <div class="map-grid-bg"></div>
+        <!-- Feature 3 -->
+        <div class="feature-detail-row" id="fleet">
+          <div class="feature-detail-content">
+            <span class="section-subtitle">Diagnostics & safety</span>
+            <h3>Elite Fleet Health & Driver Diagnostics</h3>
+            <p>
+              Monitor truck diagnostics and driver health parameters to avoid sudden vehicle breakdowns and enforce safe operation practices.
+            </p>
+            <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                OBD-II hardware diagnostics logs logged on the cloud dashboard.
+              </li>
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                Hours of Service (HOS) driver alerts to comply with safety limits.
+              </li>
+              <li class="checklist-item">
+                <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                Predictive truck component wear metrics and scheduling alerts.
+              </li>
+            </ul>
+          </div>
+          <div class="feature-detail-graphic">
+            <div style="width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 1rem; padding: 1rem;">
+              <div style="background: var(--color-bg); padding: 0.75rem; border-radius: 4px; border: 1px solid var(--color-border);">
+                <div style="display:flex; justify-content:space-between; font-size:10px; color:var(--color-text-secondary); margin-bottom:4px;">
+                  <span>Truck #0882 - Brake Pads</span>
+                  <span style="color:var(--color-error); font-weight:700;">12% Remaining (Wear Alert)</span>
+                </div>
+                <div style="width:100%; height:8px; background:var(--color-border); border-radius:10px; overflow:hidden;">
+                  <div style="width:12%; height:100%; background:var(--color-error);"></div>
                 </div>
               </div>
-
-              <!-- Active Lists -->
-              <div class="dash-panel">
-                <h4>Live Dispatch Alerts</h4>
-                <div class="shipment-list">
-                  <div class="shipment-row">
-                    <span class="shipment-id">TRK-882</span>
-                    <span>LA ➔ DEN</span>
-                    <span class="shipment-status status-active">In Transit</span>
-                  </div>
-                  <div class="shipment-row">
-                    <span class="shipment-id">TRK-904</span>
-                    <span>DEN ➔ CHI</span>
-                    <span class="shipment-status status-delayed">Traffic Delay</span>
-                  </div>
-                  <div class="shipment-row">
-                    <span class="shipment-id">TRK-410</span>
-                    <span>CHI ➔ ATL</span>
-                    <span class="shipment-status status-delivered">Completed</span>
-                  </div>
+              <div style="background: var(--color-bg); padding: 0.75rem; border-radius: 4px; border: 1px solid var(--color-border);">
+                <div style="display:flex; justify-content:space-between; font-size:10px; color:var(--color-text-secondary); margin-bottom:4px;">
+                  <span>Truck #1042 - Engine Temp</span>
+                  <span style="color:var(--color-success); font-weight:700;">Normal (85°C)</span>
                 </div>
-              </div>
-            </div>
-          </main>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Deep Dive Features -->
-  <section class="section" id="deep-dive" style="border-top: 1px solid var(--color-border);">
-    <div class="container">
-      
-      <!-- Feature 1 -->
-      <div class="feature-detail-row" id="tracking">
-        <div class="feature-detail-content">
-          <span class="section-subtitle">Real-Time Audits</span>
-          <h3>Continuous GPS & IoT Shipment Tracking</h3>
-          <p>
-            Gain absolute granular control over cargo conditions. Our platform connects directly with vehicle hardware and IoT sensors to monitor status parameters continuously.
-          </p>
-          <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
-            <li class="checklist-item">
-              <span class="checklist-icon"><i class="fas fa-check"></i></span>
-              Live geolocation coordinates updated at 3-second frequencies.
-            </li>
-            <li class="checklist-item">
-              <span class="checklist-icon"><i class="fas fa-check"></i></span>
-              IoT cargo temperature, humidity, and shock threshold tracking.
-            </li>
-            <li class="checklist-item">
-              <span class="checklist-icon"><i class="fas fa-check"></i></span>
-              Automated smart alarms sent instantly to operations managers.
-            </li>
-          </ul>
-        </div>
-        <div class="feature-detail-graphic">
-          <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80" alt="Tracking illustration using warehouse cargo" style="height:100%; object-fit:cover; border-radius:4px;">
-        </div>
-      </div>
-
-      <!-- Feature 2 -->
-      <div class="feature-detail-row" id="route">
-        <div class="feature-detail-graphic">
-          <img src="https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&w=600&q=80" alt="Route planning representation using green transport truck" style="height:100%; object-fit:cover; border-radius:4px;">
-        </div>
-        <div class="feature-detail-content">
-          <span class="section-subtitle">AI Optimizers</span>
-          <h3>Route Optimization Models</h3>
-          <p>
-            Cut detour miles and reduce driver fatigue. CargoFlow's automated dispatch engine computes traffic, weather, and toll parameters instantly.
-          </p>
-          <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
-            <li class="checklist-item">
-              <span class="checklist-icon"><i class="fas fa-check"></i></span>
-              32% average reduction in overall transport detour miles.
-            </li>
-            <li class="checklist-item">
-              <span class="checklist-icon"><i class="fas fa-check"></i></span>
-              Automatic dispatching updates for sudden congestion or hazards.
-            </li>
-            <li class="checklist-item">
-              <span class="checklist-icon"><i class="fas fa-check"></i></span>
-              Carbon footprint tracking with optimal green routing alternatives.
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Feature 3 -->
-      <div class="feature-detail-row" id="fleet">
-        <div class="feature-detail-content">
-          <span class="section-subtitle">Diagnostics & safety</span>
-          <h3>Elite Fleet Health & Driver Diagnostics</h3>
-          <p>
-            Monitor truck diagnostics and driver health parameters to avoid sudden vehicle breakdowns and enforce safe operation practices.
-          </p>
-          <ul class="expertise-list" style="grid-template-columns: 1fr; margin-bottom: 0;">
-            <li class="checklist-item">
-              <span class="checklist-icon"><i class="fas fa-check"></i></span>
-              OBD-II hardware diagnostics logs logged on the cloud dashboard.
-            </li>
-            <li class="checklist-item">
-              <span class="checklist-icon"><i class="fas fa-check"></i></span>
-              Hours of Service (HOS) driver alerts to comply with safety limits.
-            </li>
-            <li class="checklist-item">
-              <span class="checklist-icon"><i class="fas fa-check"></i></span>
-              Predictive truck component wear metrics and scheduling alerts.
-            </li>
-          </ul>
-        </div>
-        <div class="feature-detail-graphic">
-          <div style="width: 100%; height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 1rem; padding: 1rem;">
-            <div style="background: var(--color-bg); padding: 0.75rem; border-radius: 4px; border: 1px solid var(--color-border);">
-              <div style="display:flex; justify-content:space-between; font-size:10px; color:var(--color-text-secondary); margin-bottom:4px;">
-                <span>Truck #0882 - Brake Pads</span>
-                <span style="color:var(--color-error); font-weight:700;">12% Remaining (Wear Alert)</span>
-              </div>
-              <div style="width:100%; height:8px; background:var(--color-border); border-radius:10px; overflow:hidden;">
-                <div style="width:12%; height:100%; background:var(--color-error);"></div>
-              </div>
-            </div>
-            <div style="background: var(--color-bg); padding: 0.75rem; border-radius: 4px; border: 1px solid var(--color-border);">
-              <div style="display:flex; justify-content:space-between; font-size:10px; color:var(--color-text-secondary); margin-bottom:4px;">
-                <span>Truck #1042 - Engine Temp</span>
-                <span style="color:var(--color-success); font-weight:700;">Normal (85°C)</span>
-              </div>
-              <div style="width:100%; height:8px; background:var(--color-border); border-radius:10px; overflow:hidden;">
-                <div style="width:72%; height:100%; background:var(--color-success);"></div>
+                <div style="width:100%; height:8px; background:var(--color-border); border-radius:10px; overflow:hidden;">
+                  <div style="width:72%; height:100%; background:var(--color-success);"></div>
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <!-- Feature 4 (API Showcase) -->
-      <div class="feature-detail-row" id="api">
-        <div class="feature-detail-content" style="grid-column: 1 / 3; width: 100%;">
-          <span class="section-subtitle">API & Integrations</span>
-          <h3>Developer-First B2B Architecture</h3>
-          <p>
-            Connect CargoFlow's analytics engine with your warehouse managers, drivers, and billing software using clean REST frameworks and robust SDKs.
-          </p>
-          
-          <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; margin-top: 2rem; align-items: start;">
-            <div class="code-mock">
-              <span class="c-comment">// Initialize CargoFlow API connection</span><br>
-              <span class="c-yellow">const</span> cf = <span class="c-yellow">require</span>(<span class="c-green">'cargoflow-ai-sdk'</span>)(<span class="c-green">'cf_live_8832a'</span>);<br><br>
-              
-              <span class="c-comment">// Query route calculation</span><br>
-              cf.<span class="c-blue">dispatchRoute</span>({<br>
-              &nbsp;&nbsp;origin: <span class="c-green">"Denver Warehouse Hub"</span>,<br>
-              &nbsp;&nbsp;destination: <span class="c-green">"L.A. Cargo Port"</span>,<br>
-              &nbsp;&nbsp;weight: <span class="c-blue">14200</span>, <span class="c-comment">// lbs</span><br>
-              &nbsp;&nbsp;priority: <span class="c-green">"fuel_conservation"</span><br>
-              }).<span class="c-blue">then</span>((res) => {<br>
-              &nbsp;&nbsp;console.<span class="c-blue">log</span>('Optimal Path calculated successfully');<br>
-              });
-            </div>
+        <!-- Feature 4 (API Showcase) -->
+        <div class="feature-detail-row" id="api">
+          <div class="feature-detail-content" style="grid-column: 1 / 3; width: 100%;">
+            <span class="section-subtitle">API & Integrations</span>
+            <h3>Developer-First B2B Architecture</h3>
+            <p>
+              Connect CargoFlow's analytics engine with your warehouse managers, drivers, and billing software using clean REST frameworks and robust SDKs.
+            </p>
             
-            <ul class="feature-detail-list" style="list-style:none; display:flex; flex-direction:column; gap:0.75rem;">
-              <li class="checklist-item">
-                <span class="checklist-icon"><i class="fas fa-check"></i></span>
-                REST APIs with full JSON request payloads.
-              </li>
-              <li class="checklist-item">
-                <span class="checklist-icon"><i class="fas fa-check"></i></span>
-                Webhooks providing real-time status updates.
-              </li>
-              <li class="checklist-item">
-                <span class="checklist-icon"><i class="fas fa-check"></i></span>
-                Documentation with code examples.
-              </li>
-            </ul>
+            <div class="api-grid-container">
+              <div class="code-mock">
+                <span class="c-comment">// Initialize CargoFlow API connection</span><br>
+                <span class="c-yellow">const</span> cf = <span class="c-yellow">require</span>(<span class="c-green">'cargoflow-ai-sdk'</span>)(<span class="c-green">'cf_live_8832a'</span>);<br><br>
+                
+                <span class="c-comment">// Query route calculation</span><br>
+                cf.<span class="c-blue">dispatchRoute</span>({<br>
+                &nbsp;&nbsp;origin: <span class="c-green">"Denver Warehouse Hub"</span>,<br>
+                &nbsp;&nbsp;destination: <span class="c-green">"L.A. Cargo Port"</span>,<br>
+                &nbsp;&nbsp;weight: <span class="c-blue">14200</span>, <span class="c-comment">// lbs</span><br>
+                &nbsp;&nbsp;priority: <span class="c-green">"fuel_conservation"</span><br>
+                }).<span class="c-blue">then</span>((res) => {<br>
+                &nbsp;&nbsp;console.<span class="c-blue">log</span>('Optimal Path calculated successfully');<br>
+                });
+              </div>
+              
+              <ul class="api-feature-list">
+                <li class="checklist-item">
+                  <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                  REST APIs with full JSON request payloads.
+                </li>
+                <li class="checklist-item">
+                  <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                  Webhooks providing real-time status updates.
+                </li>
+                <li class="checklist-item">
+                  <span class="checklist-icon"><i class="fas fa-check" aria-hidden="true"></i></span>
+                  Documentation with code examples.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CTA Banner Section -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <h2>Want a Custom Workflow Integration?</h2>
+          <p>Talk directly with our B2B software architect team to plan a customized integration strategy with your existing SAP or Oracle architecture.</p>
+          <div class="cta-banner-actions">
+            <a href="contact.html" class="btn btn-white">Schedule Architect Call</a>
+            <a href="pricing.html" class="btn btn-secondary btn-hero-outline">Explore Plans</a>
           </div>
         </div>
       </div>
-
-    </div>
-  </section>
-
-  <!-- CTA Banner Section -->
-  <section class="section">
-    <div class="container">
-      <div class="cta-banner">
-        <h2>Want a Custom Workflow Integration?</h2>
-        <p>Talk directly with our B2B software architect team to plan a customized integration strategy with your existing SAP or Oracle architecture.</p>
-        <div class="cta-banner-actions">
-          <a href="contact.html" class="btn btn-white">Schedule Architect Call</a>
-          <a href="pricing.html" class="btn btn-secondary" style="border-color: white; color: white;">Explore Plans</a>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- Footer -->
   <footer class="footer">
@@ -367,7 +396,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo" aria-label="CargoFlow AI Home">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 40px; height: 40px;">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg" width="40" height="40">
               <rect x="2" y="2" width="20" height="20" rx="4" fill="#ffffff"/>
               <path d="M7 12l3 3 7-7" stroke="#1b4332" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
@@ -377,7 +406,7 @@
         </div>
         
         <div>
-          <h4 class="footer-title">Product</h4>
+          <h3 class="footer-title">Product</h3>
           <ul class="footer-links">
             <li><a href="product.html">Core Platform</a></li>
             <li><a href="product.html#tracking">Shipment Tracking</a></li>
@@ -387,7 +416,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Company</h4>
+          <h3 class="footer-title">Company</h3>
           <ul class="footer-links">
             <li><a href="contact.html">About CargoFlow</a></li>
             <li><a href="contact.html">Enterprise Sales</a></li>
@@ -397,7 +426,7 @@
         </div>
 
         <div>
-          <h4 class="footer-title">Resources</h4>
+          <h3 class="footer-title">Resources</h3>
           <ul class="footer-links">
             <li><a href="product.html#api">Developer APIs</a></li>
             <li><a href="index.html#features">Feature List</a></li>
